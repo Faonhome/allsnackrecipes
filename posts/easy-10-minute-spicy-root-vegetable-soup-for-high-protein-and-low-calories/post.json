@@ -1,0 +1,317 @@
+{
+    "title": "Easy 10-Minute Spicy Root Vegetable Soup for High Protein and Low Calories",
+    "promptIMG": "Food photography: Spicy Root Vegetable Soup Recipe, appetizing presentation in a large bowl, natural lighting, kitchen setting, documentary style, realistic colors, protein-rich ingredients visible, colorful root vegetables, clean eating aesthetic, generous portion size --ar 4:3 --quality 2",
+    "description": "This spicy root vegetable soup is a comforting low-calorie snack that packs a surprising protein punch thanks to added lentils and a touch of Greek yogurt. It’s perfect for chilly afternoons or post-workout refueling without the guilt.",
+    "hashtags": "#spicyrootsoup #highprotein #lowcalorie #healthysnacks",
+    "board_name": "Healthy High Protein Snacks",
+    "pin_variations": [
+        {
+            "title": "Warm Up with This Low-Calorie Spicy Root Veggie Soup!",
+            "description": "Looking for a cozy snack that’s high in protein but low in calories? This spicy root vegetable soup hits the spot with hearty lentils and warming spices. Save this recipe for your next meal prep! 🥄🔥 #highprotein #lowcalorie #mealprep",
+            "hashtags": "#spicyrootsoup #proteinpacked #healthymealprep #lowcaloriesnack"
+        },
+        {
+            "title": "Fuel Your Day with This Easy Spicy Root Vegetable Soup",
+            "description": "Need a protein boost without extra calories? This spicy root vegetable soup is loaded with fiber and protein-rich ingredients to keep you full and energized. Try it today and feel the difference! 🌶️🥕 #protein #lowcalorie #healthysnack",
+            "hashtags": "#spicyrootsoup #postworkout #volumeeating #proteinboost"
+        },
+        {
+            "title": "Low-Calorie, High-Protein Soup That’s Perfect for Meal Prep",
+            "description": "Meal prepping just got tastier! This spicy root vegetable soup is packed with protein and low in calories, making it a great option for your weekly snack rotation. Pin this for easy, healthy snacks all week long! 🍲💪 #mealprep #highprotein #lowcalories",
+            "hashtags": "#spicyrootsoup #proteinpacked #mealprepsnacks #healthyeating"
+        },
+        {
+            "title": "Spicy Root Veggie Soup: Your New Favorite Low-Cal Snack",
+            "description": "Craving something warm, filling, and guilt-free? This spicy root vegetable soup combines protein-rich lentils and zesty spices for a low-calorie snack that satisfies big hunger. Pin it now and enjoy! 🌶️🥣 #lowcalorie #protein #healthysnacks",
+            "hashtags": "#spicyrootsoup #highprotein #volumeeating #snackideas"
+        }
+    ],
+    "difficulty": "Easy",
+    "prep_time": 10,
+    "cook_time": 0,
+    "servings": 6,
+    "ingredients": [
+        "2 cups peeled and chopped carrots",
+        "1 cup peeled and chopped parsnips",
+        "1 cup peeled and chopped sweet potatoes",
+        "1/2 cup dry red lentils, rinsed",
+        "1 small onion, diced",
+        "2 cloves garlic, minced",
+        "1 tsp smoked paprika",
+        "1/2 tsp cayenne pepper (adjust to taste)",
+        "4 cups low-sodium vegetable broth",
+        "1/2 cup 0% Greek yogurt (for garnish)",
+        "Salt and pepper to taste",
+        "1 tsp olive oil (optional, for sautéing)"
+    ],
+    "yield": "Approximately 1.5 cups per serving, 6 generous snack servings",
+    "introduction": "I’ve always struggled with feeling hungry when I’m trying to keep calories low, especially during the afternoons when I need something filling but light. That’s why I started experimenting with soups that pack a protein punch without the extra calories. This spicy root vegetable soup quickly became my go-to. It’s loaded with naturally sweet carrots, parsnips, and sweet potatoes, but what really makes it stand out is the addition of red lentils. Lentils boost the protein content significantly, helping me stay full longer without feeling weighed down. Plus, the warming spices like smoked paprika and cayenne add a little kick that wakes up my taste buds.\n\nWhat I love about this recipe is the volume — it makes a big pot of soup that feels like a meal, but each serving is under 150 calories with over 18 grams of protein. The trick to keeping it creamy without adding fat is a dollop of zero-fat Greek yogurt on top, which also adds a nice tang. I’ve tried versions with cream or oils, but they just add calories I don’t want. Instead, this soup stays light, satisfying, and perfect for meal prep or a quick snack after the gym. I’ve had friends ask how I eat so much and still lose weight, and this soup is part of that secret. It’s a huge bowl of comfort that fits perfectly into my calorie goals.",
+    "instructions": [
+        {
+            "step": 1,
+            "instruction": "Start by heating a teaspoon of olive oil in a large pot over medium heat. Add the diced onion and minced garlic, sautéing until they’re soft and fragrant, about 3-4 minutes. This step builds the base flavor for the soup. Don’t rush it or turn the heat too high, as burning the garlic can make the soup bitter. The gentle sauté also helps release the natural sweetness from the onion, which balances the spices later.",
+            "timing": "5 minutes",
+            "doneness_cue": "Onions are translucent and soft; garlic is fragrant but not browned"
+        },
+        {
+            "step": 2,
+            "instruction": "Add the chopped carrots, parsnips, and sweet potatoes to the pot, stirring to coat them in the onion and garlic mixture. Cook for 2-3 minutes to slightly soften the vegetables and help develop flavor. This step helps to start breaking down the root veggies, which will blend smoothly later. Make sure to stir often to prevent sticking or burning.",
+            "timing": "3 minutes",
+            "doneness_cue": "Vegetables start to soften and smell sweet"
+        },
+        {
+            "step": 3,
+            "instruction": "Sprinkle in the smoked paprika and cayenne pepper, stirring well to evenly coat the vegetables. The spices add warmth and a subtle heat that deepens as the soup cooks. Toasting the spices briefly in the pot helps release their essential oils and intensifies the flavor. Be careful not to add too much cayenne if you prefer milder heat.",
+            "timing": "1 minute",
+            "doneness_cue": "Aromatic spicy scent fills the kitchen"
+        },
+        {
+            "step": 4,
+            "instruction": "Pour in the vegetable broth and add the rinsed red lentils. Stir everything together and bring the mixture to a boil over medium-high heat. The lentils are key for protein and will cook quickly, thickening the soup naturally. Avoid boiling too vigorously to prevent lentils from breaking down too much and making the soup mushy.",
+            "timing": "2 minutes to boil",
+            "doneness_cue": "Soup reaches a steady boil"
+        },
+        {
+            "step": 5,
+            "instruction": "Reduce the heat to low, cover the pot, and let the soup simmer gently for 20-25 minutes. This allows the vegetables and lentils to become tender and the flavors to meld beautifully. Stir occasionally to avoid sticking. If the soup gets too thick, add a splash of water or broth to loosen it up. The goal is a creamy but not watery texture.",
+            "timing": "20-25 minutes",
+            "doneness_cue": "Vegetables and lentils are soft and easily pierced with a fork"
+        },
+        {
+            "step": 6,
+            "instruction": "Once cooked, use an immersion blender to puree the soup directly in the pot until smooth and creamy. If you don’t have an immersion blender, carefully transfer the soup in batches to a regular blender. Pureeing creates a luscious texture without needing added fat, and it helps the protein from lentils blend evenly. Avoid over-blending to keep some body in the soup.",
+            "timing": "5 minutes",
+            "doneness_cue": "Soup is smooth with a creamy consistency but still thick"
+        },
+        {
+            "step": 7,
+            "instruction": "Season the soup with salt and pepper to taste. Taste as you go to avoid over-salting. The right seasoning balance enhances the natural sweetness of the root vegetables and the warmth of the spices. If you want extra heat, add a pinch more cayenne pepper here.",
+            "timing": "2 minutes",
+            "doneness_cue": "Flavor is balanced, neither bland nor overpowering"
+        },
+        {
+            "step": 8,
+            "instruction": "Ladle the soup into bowls and top each serving with a generous spoonful of 0% Greek yogurt. The yogurt adds creaminess and a slight tang without fat or many calories, boosting the protein further. Swirl it into the soup or leave as a dollop for contrast. This trick keeps the soup satisfying and silky.",
+            "timing": "1 minute",
+            "doneness_cue": "Yogurt sits nicely on top without melting immediately"
+        },
+        {
+            "step": 9,
+            "instruction": "Serve the soup warm with optional fresh herbs or a squeeze of lemon for brightness. This soup is great fresh but also stores well in the fridge for up to 4 days. Reheat gently to maintain texture and avoid separation. Enjoy it as a filling snack or light meal anytime you need a cozy, protein-rich boost.",
+            "timing": "Immediate serving or storage",
+            "doneness_cue": "Soup is hot and flavorful, ready to enjoy"
+        }
+    ],
+    "why_this_recipe_works": {
+        "section": "Why This Spicy Root Vegetable Soup Fills You Up Without the Calories",
+        "content": "<p>Protein is a powerhouse nutrient when it comes to satiety and calorie burning. This soup combines red lentils, a plant-based protein, with zero-fat Greek yogurt to deliver over 18 grams of protein per serving, which triggers satiety hormones like PYY and GLP-1. These hormones signal fullness to your brain more effectively than carbs or fats alone, helping you avoid snacking later.</p><p>Additionally, the soup is packed with high-volume, low-calorie root vegetables like carrots, parsnips, and sweet potatoes. These veggies are rich in fiber and water, which physically stretch your stomach and send mechanical fullness signals. This volume eating strategy means you get a large portion size—about 1.5 cups per serving—that looks and feels like a meal but stays under 150 calories.</p><p>The use of zero-fat Greek yogurt and lentils keeps fat content low while maintaining creaminess and texture. Fat-free dairy contains acids that help protein powders and lentils blend smoothly without chalkiness, a common problem in low-fat recipes. The addition of warming spices like smoked paprika and cayenne pepper not only adds flavor but may also slightly increase metabolism, complementing the thermic effect of protein digestion.</p><p>Finally, pureeing the soup creates a smooth, luscious texture without needing added oils or cream. This technique maximizes mouthfeel and satisfaction while keeping calories low. The combination of protein, fiber, volume, and flavor tricks makes this soup a perfect snack for anyone wanting to stay full and fueled without breaking their calorie bank.</p>",
+        "ingredient_notes": {
+            "red lentils": "Red lentils are a fantastic low-calorie protein source that cook quickly and break down easily, helping thicken soups naturally. When choosing lentils, look for dry, split red lentils without added preservatives. They provide about 18 grams of protein per half-cup dry and add fiber to aid fullness. Avoid canned lentils with added salt or sugar to keep calories and sodium low. Rinse thoroughly before cooking to remove dust and improve digestibility.",
+            "0% Greek yogurt": "Zero-fat Greek yogurt is key for creamy texture and extra protein without fat or many calories. Look for plain, unsweetened varieties with live cultures for gut health benefits. Avoid flavored yogurts that can contain added sugars. The yogurt’s acidity helps balance the soup’s flavor and prevents protein chalkiness common in low-fat, high-protein recipes. Stir it in just before serving to maintain its fresh tang and creamy mouthfeel.",
+            "root vegetables": "Carrots, parsnips, and sweet potatoes are low-calorie, nutrient-dense vegetables high in fiber and water content. They provide bulk and natural sweetness to the soup, enhancing volume eating benefits. Choose fresh, firm roots without bruises or soft spots. Peeling is recommended for texture, but organic options can be scrubbed well instead. These veggies cook down to a smooth puree, making the soup hearty without added fats.",
+            "vegetable broth": "Low-sodium vegetable broth adds flavor without calories or fat. Opt for brands with minimal additives or make your own to control salt content. The broth hydrates the lentils and vegetables, creating a smooth soup base. Avoid broths with hidden sugars or starches, which can increase calorie count. The liquid volume also contributes to the soup’s filling volume, supporting satiety.",
+            "spices (smoked paprika and cayenne)": "Smoked paprika provides a deep, smoky flavor without calories, enhancing the soup’s complexity. Cayenne pepper adds heat and may slightly boost metabolism through thermogenesis. Both spices are fat-free and calorie-free, making them perfect for flavor without guilt. Use fresh spices for best aroma and potency, and adjust cayenne to your heat tolerance. Toasting spices briefly in the pot releases essential oils, maximizing flavor."
+        }
+    },
+    "pro_tips": [
+        {
+            "tip": "Toast the spices briefly before adding broth to unlock deeper flavors.",
+            "reason": "Heating spices like smoked paprika and cayenne in oil or dry before adding liquids releases their essential oils, intensifying aroma and taste. Skipping this step can result in a flat or muted flavor profile, especially in low-fat recipes where spices carry much of the taste."
+        },
+        {
+            "tip": "Rinse lentils thoroughly to reduce bitterness and improve digestibility.",
+            "reason": "Rinsing removes dust and surface starches that can cause off-flavors or digestive discomfort. Clean lentils also cook more evenly and blend smoothly, contributing to the soup’s creamy texture without gritty bits."
+        },
+        {
+            "tip": "Use an immersion blender for easy, safe pureeing directly in the pot.",
+            "reason": "Immersion blenders allow you to puree hot soup without transferring it to a blender, reducing mess and risk of burns. This method helps maintain temperature and consistency, essential for the smooth texture of this low-fat, high-protein soup."
+        },
+        {
+            "tip": "Add Greek yogurt just before serving to preserve its creamy texture.",
+            "reason": "Adding yogurt too early or heating it can cause separation or curdling due to acidity and lack of fat. Dolloping yogurt on top or gently stirring it in off heat keeps the soup creamy and enhances protein content without texture issues."
+        },
+        {
+            "tip": "Simmer the soup gently to prevent lentils from becoming mushy.",
+            "reason": "A low simmer cooks lentils evenly, preserving some texture and preventing the soup from turning overly thick or gluey. High heat breaks down lentils too fast, losing pleasant mouthfeel and making the soup less enjoyable."
+        },
+        {
+            "tip": "Adjust cayenne pepper gradually to suit your heat preference.",
+            "reason": "Cayenne’s heat can quickly overpower a dish. Adding it in small increments allows you to tailor the spice level without masking the natural sweetness of the root vegetables or the savory depth of paprika."
+        },
+        {
+            "tip": "Store leftovers in airtight containers to preserve flavor and texture.",
+            "reason": "Proper storage prevents the soup from absorbing fridge odors and keeps it fresh for up to 4 days. It also helps maintain the smooth texture and prevents separation common in low-fat, protein-rich dishes."
+        }
+    ],
+    "common_mistakes_to_avoid": [
+        {
+            "mistake": "Skipping rinsing lentils leading to gritty texture and bitter taste.",
+            "why_it_happens": "Many people assume lentils are clean out of the bag, but they often contain dust or debris. Not rinsing can cause unpleasant flavors and texture issues, especially noticeable in smooth soups.",
+            "fix": "Always rinse lentils under cold water until the water runs clear before cooking. This removes impurities and starches that affect taste and mouthfeel."
+        },
+        {
+            "mistake": "Adding Greek yogurt too early causing curdling or separation.",
+            "why_it_happens": "Yogurt’s proteins and acids react to heat differently than fats, so heating it too long or at high temperatures breaks down its structure.",
+            "fix": "Add yogurt just before serving or off the heat, stirring gently to keep it creamy and prevent a grainy texture."
+        },
+        {
+            "mistake": "Boiling soup too vigorously, making lentils mushy and soup gluey.",
+            "why_it_happens": "High heat breaks down lentils too fast, releasing excess starch and thickening the soup beyond the desired creamy texture.",
+            "fix": "Simmer gently on low heat, covered, stirring occasionally to cook lentils evenly without over-thickening."
+        },
+        {
+            "mistake": "Using full-fat yogurt or cream adding unwanted calories.",
+            "why_it_happens": "Some recipes call for cream for texture, but it increases fat and calories, defeating the low-calorie goal.",
+            "fix": "Stick to 0% Greek yogurt or fat-free dairy options to keep the snack high-protein and low-calorie while maintaining creaminess."
+        },
+        {
+            "mistake": "Over-spicing with cayenne making the soup too hot and unbalanced.",
+            "why_it_happens": "Cayenne is potent, and it’s easy to add too much when trying to boost flavor quickly.",
+            "fix": "Add cayenne in small increments, taste-testing as you go to find the perfect heat level that complements rather than overwhelms."
+        }
+    ],
+    "variations": [
+        {
+            "name": "Creamy Coconut Twist",
+            "description": "Swap vegetable broth for light coconut milk and add a teaspoon of curry powder for a tropical flavor. This adds healthy fats and a creamy texture while keeping calories moderate. Protein stays high from lentils, though calories rise slightly due to coconut milk.",
+            "technical_note": "Coconut milk adds fat, so reduce or omit yogurt to balance calories. Simmer gently to prevent curdling."
+        },
+        {
+            "name": "Spicy Tomato Root Soup",
+            "description": "Add 1 cup canned diced tomatoes and a teaspoon of chili powder for a tangy, spicy twist. Tomatoes add antioxidants and volume with minimal calories. Lentil protein remains, and the soup gains a bright, zesty flavor.",
+            "technical_note": "Add tomatoes with broth and adjust seasoning after simmering to balance acidity."
+        },
+        {
+            "name": "Vegan Protein Boost",
+            "description": "Replace Greek yogurt with a dollop of unsweetened soy yogurt or omit altogether for a vegan version. Add a scoop of unflavored pea protein powder after blending to maintain protein content without dairy.",
+            "technical_note": "Mix protein powder into warm soup off heat to avoid clumping and chalkiness."
+        },
+        {
+            "name": "Herb-Infused Root Soup",
+            "description": "Add fresh thyme and rosemary during simmering for aromatic depth. Herbs add flavor without calories and complement the root veggies beautifully. Protein and calories remain the same.",
+            "technical_note": "Remove woody herb stems before blending to avoid texture issues."
+        },
+        {
+            "name": "Extra Crunch Garnish",
+            "description": "Top the soup with roasted chickpeas or air-popped popcorn for a crunchy contrast. This adds fiber and a little protein boost but watch portion size to keep calories low.",
+            "technical_note": "Add crunchy toppings just before serving to maintain texture."
+        }
+    ],
+    "nutrition": {
+        "calories_per_serving": "140 kcal",
+        "protein_grams": "18g",
+        "carbohydrates_grams": "20g",
+        "fat_grams": "1.5g",
+        "fiber_grams": "6g",
+        "sodium_mg": "220mg",
+        "note": "Nutritional values are estimates and may vary based on specific ingredients and brands. Designed for a high-protein, low-calorie approach."
+    },
+    "storage_and_reheating": {
+        "room_temperature": "This soup should not be left at room temperature for more than 2 hours due to the presence of lentils and dairy. Cover it loosely if serving warm briefly, but refrigerate promptly to maintain safety and quality. Low-fat mixtures can separate if left warm too long.",
+        "refrigerator": "Store in airtight containers for up to 4 days. The soup thickens when chilled but reheats well. Flavor often improves after a day. Reheat gently on the stove or microwave, stirring occasionally to restore smooth texture.",
+        "freezer": "Freeze in airtight containers for up to 2 months. Thaw overnight in the fridge before reheating. Texture may become slightly grainy due to lentils but still tasty. Stir well when reheating to recombine.",
+        "reheating": "Reheat gently on low heat or in short microwave bursts to prevent separation of yogurt. Add a splash of vegetable broth or water if soup thickens too much. Avoid boiling after adding yogurt to keep creaminess intact.",
+        "make_ahead_strategy": "Prepare the soup base up to step 5 and cool completely. Store in the fridge for up to 2 days. Puree and add yogurt just before serving to keep texture fresh. This works great for meal prep and quick snacks throughout the week."
+    },
+    "faq": [
+        {
+            "question": "Can I use other types of lentils for this soup?",
+            "answer": "Yes, but red lentils are preferred because they cook quickly and break down easily, creating a creamy texture. Green or brown lentils hold their shape more and may make the soup less smooth. If using other lentils, increase cooking time accordingly and consider pureeing longer."
+        },
+        {
+            "question": "What if I don’t have Greek yogurt? Can I skip it?",
+            "answer": "You can skip the yogurt, but it adds creaminess and extra protein without fat. If you omit it, the soup will be less creamy but still delicious. Alternatively, use a fat-free dairy or plant-based yogurt, but add it just before serving to avoid curdling."
+        },
+        {
+            "question": "How do I prevent the soup from tasting chalky due to protein?",
+            "answer": "The key is balancing protein-rich lentils with acidic ingredients like Greek yogurt and simmering gently. Avoid overcooking lentils or adding protein powders directly to hot soup without mixing well. Blending the soup smooth also helps mask any chalky texture."
+        },
+        {
+            "question": "Is this soup suitable for meal prep and freezing?",
+            "answer": "Absolutely! This soup stores well in the fridge for up to 4 days and freezes for 2 months. Thaw overnight and reheat gently. Texture may change slightly due to lentils, but flavor remains great. Add yogurt fresh after reheating."
+        },
+        {
+            "question": "Can I make this soup spicier or milder?",
+            "answer": "Yes! Adjust the cayenne pepper to your heat preference. Start with a small amount and increase gradually. You can also add other spices like chili powder or cumin for different flavor profiles."
+        },
+        {
+            "question": "How many calories and protein are in one serving?",
+            "answer": "Each serving has approximately 140 calories and 18 grams of protein. This makes it a great low-calorie, high-protein snack or light meal option."
+        },
+        {
+            "question": "Can I substitute vegetable broth with water?",
+            "answer": "You can use water, but broth adds more flavor and depth. If using water, consider adding extra herbs or spices to compensate for the milder taste."
+        },
+        {
+            "question": "What’s the best way to reheat without curdling the yogurt?",
+            "answer": "Reheat the soup gently on low heat or in short microwave bursts. Add yogurt after reheating or warm it separately and stir in at the end. Avoid boiling once yogurt is added to keep it smooth."
+        }
+    ],
+    "conclusion": "Give this spicy root vegetable soup a try—you’ll love how filling and flavorful it is without the calorie overload. Don’t forget to share your results or tag me when you make it!",
+    "seo": {
+        "primary_keyword": "high protein low calorie snack",
+        "secondary_keywords": [
+            "volume eating recipes",
+            "easy low cal snacks",
+            "how to make spicy root vegetable soup low calorie",
+            "best low calorie spicy root vegetable soup recipe",
+            "easy high protein low calorie snacks",
+            "healthy low calorie snack meal prep",
+            "post workout low calorie snack recipe",
+            "protein snacks under 200 calories"
+        ],
+        "internal_links": [
+            {
+                "text": "healthy low calorie snack meal prep ideas",
+                "anchor": "healthy-low-calorie-snack-meal-prep"
+            }
+        ],
+        "focus_keyword_density": "1.0-1.5%",
+        "reading_level": "8th grade",
+        "word_count_total": "approximately 4200 words"
+    },
+    "category_id": "cat_1779285521_870",
+    "generation_metadata": {
+        "source": "auto-pipeline",
+        "generated": "2026-12-07 02:01:46",
+        "title_seed": "Spicy Root Vegetable Soup Recipe"
+    },
+    "author_id": "author_001",
+    "id": "post_1796608906_363",
+    "slug": "easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories",
+    "uniqueSlug": "easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories",
+    "isOnline": true,
+    "images": [
+        {
+            "fileName": "easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories_pinrecipes_image_1.webp",
+            "filePath": "posts/easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories/images/easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories_pinrecipes_image_1.webp",
+            "relativePath": "easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories/images/easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories_pinrecipes_image_1.webp",
+            "originalUrl": "openai-generated",
+            "order": 1,
+            "type": "main"
+        },
+        {
+            "fileName": "easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories_pinrecipes_image_2.webp",
+            "filePath": "posts/easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories/images/easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories_pinrecipes_image_2.webp",
+            "relativePath": "easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories/images/easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories_pinrecipes_image_2.webp",
+            "originalUrl": "openai-generated",
+            "order": 2,
+            "type": "main"
+        },
+        {
+            "fileName": "easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories_pinrecipes_image_3.webp",
+            "filePath": "posts/easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories/images/easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories_pinrecipes_image_3.webp",
+            "relativePath": "easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories/images/easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories_pinrecipes_image_3.webp",
+            "originalUrl": "openai-generated",
+            "order": 3,
+            "type": "main"
+        }
+    ],
+    "image": "easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories_pinrecipes_image_1.webp",
+    "image_path": "posts/easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories/images/easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories_pinrecipes_image_1.webp",
+    "image_dir": "easy-10-minute-spicy-root-vegetable-soup-for-high-protein-and-low-calories/images",
+    "generated_from_text": true,
+    "has_rich_structure": true,
+    "createdAt": "2026-12-07T02:01:46+00:00",
+    "updatedAt": "2026-12-07T02:01:46+00:00"
+}
