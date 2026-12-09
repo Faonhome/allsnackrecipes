@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://allsnackrecipes.com/sitemap.xml
+Sitemap: https://allsnackrecipes.com/sitemap-recipes-archive.xml
