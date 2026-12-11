@@ -40,3 +40,4 @@ posts/*/images/*_fb_frame_*.webp
 
 # Generated text videos
 tools/text-videos/out/
+tools/recipe-video/out/
