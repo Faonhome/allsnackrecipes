@@ -8,7 +8,7 @@
 
     // ==================== CONFIGURATION ====================
     const ADS_CONFIG = {
-            "publisherId": "ca-pub-3666818985097490",
+            "publisherId": "ca-pub-6148321058276899",
             "enabled": true,
             "injectionDelay": 300,
             "placements": [

@@ -1,0 +1,16 @@
+# internal work files of the old tool: not for visitors (the files stay in the repo)
+/settings.json / 302
+/profiles.json / 302
+/prompts.json / 302
+/debug-daily.txt / 302
+/fb_pending_comments.json / 302
+/fb_posted_log.json / 302
+/yt_posted_log.json / 302
+/keywords-queue.json / 302
+/run-daily.sh / 302
+/run-pipeline.sh / 302
+/fb-auto-post.sh / 302
+/yt-auto-post.sh / 302
+/README.md / 302
+/.htaccess / 302
+/src/index.js / 302
