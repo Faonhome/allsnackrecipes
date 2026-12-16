@@ -362,6 +362,7 @@ ${guideBand(lang, segs)}`;
   ${a.body.map((p) => `<p>${esc(p)}</p>`).join('\n  ')}
   <h2>${esc(a.affiliateTitle)}</h2>
   <p>${esc(a.affiliate)}</p>
+  ${site.contactEmail ? `<p>${esc(a.contact)} <a href="mailto:${site.contactEmail}">${site.contactEmail}</a></p>` : ''}
 </section>`;
     write(segs, layout({ lang, segs, alternates: alternatesFor('about'), title: `${a.title} | ${site.name}`, desc: a.desc, body, current: 'about', crumbs: [[a.h1]] }));
     count++;
@@ -375,6 +376,7 @@ ${guideBand(lang, segs)}`;
   <h1>${esc(p.h1)}</h1>
   <p class="draft">${esc(p.draft)}</p>
   ${p.body.map(([h, x]) => `<h2>${esc(h)}</h2>\n  <p>${esc(x)}</p>`).join('\n  ')}
+  ${site.privacyEmail ? `<p>${esc(p.contact)} <a href="mailto:${site.privacyEmail}">${site.privacyEmail}</a>.</p>` : ''}
 </section>`;
     write(segs, layout({ lang, segs, alternates: alternatesFor('privacy'), title: `${p.title} | ${site.name}`, desc: p.desc, body, crumbs: [[p.h1]] }));
     count++;

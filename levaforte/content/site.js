@@ -12,7 +12,9 @@ const site = {
   // Address your email tool gives you for its signup form (Brevo, MailerLite...).
   // While empty, the form collects nothing and tells the visitor signups open soon.
   newsletterAction: '',
-  contactEmail: '',
+  // Both addresses must exist (Cloudflare Email Routing) before the site goes live.
+  contactEmail: 'ciao@levaforte.com',
+  privacyEmail: 'privacy@levaforte.com',
 };
 
 const ui = {
@@ -92,6 +94,7 @@ const ui = {
         'Levaforte è un sito di cucina per le donne dopo i 50 anni. Proponiamo cene leggere e piatti ricchi di proteine, con ingredienti semplici e tempi brevi.',
         'Non siamo medici e non vendiamo cure. Le nostre ricette non sostituiscono il parere del medico o del farmacista: se hai un problema di salute o segui una terapia, parlane con loro.',
       ],
+      contact: 'Per scriverci:',
       affiliateTitle: 'Link affiliati',
       affiliate: 'Alcune pagine e alcune email possono contenere link affiliati, sempre indicati con la dicitura «link affiliato». Se acquisti tramite questi link riceviamo una commissione, senza costi in più per te. Gli integratori non sostituiscono una dieta varia ed equilibrata.',
     },
@@ -99,6 +102,7 @@ const ui = {
       title: 'Informativa privacy',
       desc: 'Come Levaforte tratta i dati personali.',
       h1: 'Informativa privacy',
+      contact: 'Per ogni richiesta sui tuoi dati, scrivi a',
       draft: 'Bozza da completare prima della pubblicazione: mancano il titolare del trattamento e lo strumento di invio delle email.',
       body: [
         ['Quali dati raccogliamo', 'Raccogliamo il nome e l’indirizzo email che ci dai quando richiedi la guida gratuita. Non chiediamo dati sulla tua salute.'],
@@ -189,6 +193,7 @@ const ui = {
         'Levaforte est un site de cuisine pour les femmes après 50 ans. Nous proposons des dîners légers et des plats riches en protéines, avec des ingrédients simples et des temps courts.',
         'Nous ne sommes pas médecins et nous ne vendons pas de traitement. Nos recettes ne remplacent pas l’avis du médecin ou du pharmacien : si vous avez un problème de santé ou suivez un traitement, parlez-en avec eux.',
       ],
+      contact: 'Pour nous écrire :',
       affiliateTitle: 'Liens affiliés',
       affiliate: 'Certaines pages et certains emails peuvent contenir des liens affiliés, toujours signalés par la mention « lien affilié ». Si vous achetez par ces liens, nous recevons une commission, sans coût supplémentaire pour vous. Les compléments alimentaires ne remplacent pas une alimentation variée et équilibrée.',
     },
@@ -196,6 +201,7 @@ const ui = {
       title: 'Politique de confidentialité',
       desc: 'Comment Levaforte traite les données personnelles.',
       h1: 'Politique de confidentialité',
+      contact: 'Pour toute demande concernant vos données, écrivez à',
       draft: 'Brouillon à compléter avant la mise en ligne : il manque le responsable du traitement et l’outil d’envoi des emails.',
       body: [
         ['Les données collectées', 'Nous collectons le prénom et l’adresse email que vous donnez en demandant le guide gratuit. Nous ne demandons aucune donnée sur votre santé.'],
@@ -286,6 +292,7 @@ const ui = {
         'Levaforte es un sitio de cocina para mujeres después de los 50. Proponemos cenas ligeras y platos ricos en proteínas, con ingredientes sencillos y tiempos cortos.',
         'No somos médicos y no vendemos tratamientos. Nuestras recetas no sustituyen el consejo del médico o del farmacéutico: si tienes un problema de salud o sigues un tratamiento, consúltalo con ellos.',
       ],
+      contact: 'Para escribirnos:',
       affiliateTitle: 'Enlaces de afiliado',
       affiliate: 'Algunas páginas y algunos emails pueden contener enlaces de afiliado, siempre indicados con la mención «enlace de afiliado». Si compras a través de ellos recibimos una comisión, sin coste adicional para ti. Los complementos alimenticios no sustituyen una dieta variada y equilibrada.',
     },
@@ -293,6 +300,7 @@ const ui = {
       title: 'Política de privacidad',
       desc: 'Cómo trata Levaforte los datos personales.',
       h1: 'Política de privacidad',
+      contact: 'Para cualquier solicitud sobre tus datos, escribe a',
       draft: 'Borrador por completar antes de publicar: faltan el responsable del tratamiento y la herramienta de envío de emails.',
       body: [
         ['Qué datos recogemos', 'Recogemos el nombre y la dirección de email que nos das al pedir la guía gratuita. No pedimos datos sobre tu salud.'],
@@ -383,6 +391,7 @@ const ui = {
         'Levaforte is a cooking site for women over 50. We share light dinners and protein-rich dishes, with simple ingredients and short cooking times.',
         'We are not doctors and we do not sell treatments. Our recipes do not replace advice from your doctor or pharmacist: if you have a health problem or take medication, talk to them.',
       ],
+      contact: 'To write to us:',
       affiliateTitle: 'Affiliate links',
       affiliate: 'Some pages and emails may contain affiliate links, always marked “affiliate link”. If you buy through them we earn a commission, at no extra cost to you. Food supplements do not replace a varied, balanced diet.',
     },
@@ -390,6 +399,7 @@ const ui = {
       title: 'Privacy policy',
       desc: 'How Levaforte handles personal data.',
       h1: 'Privacy policy',
+      contact: 'For any request about your data, write to',
       draft: 'Draft to complete before publishing: the data controller and the email tool are missing.',
       body: [
         ['What we collect', 'We collect the first name and email address you give us when you ask for the free guide. We do not ask for any health data.'],
