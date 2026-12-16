@@ -17,7 +17,10 @@ The pages are written to `public/`. That folder is what gets hosted.
 - `content/recipes.js`: the recipes, with one text block per language.
 - `static/`: style, script and icon, copied as is.
 - `build.js`: the page generator, no dependencies.
-- `content/guide.js` and `guide/make-pdf.js`: the free guide. `node guide/make-pdf.js` writes the PDF into `static/` (needs Playwright with Chromium); the PDF is committed, so the site build itself needs nothing.
+- `content/recipes-feste.js`: the 15 holiday recipes (series "Feste leggere").
+- `content/guide.js` and `guide/make-pdfs.js`: `node guide/make-pdfs.js` writes the free guide, the holiday booklet and the brand images (needs Playwright with Chromium). The results are committed, so the site build itself needs nothing.
+- `brand/`: logo files, social images, fonts, and `tools/make-logo.py` which redraws the logo (needs fonttools).
+- `BIBLE.md`: the project reference (brand, audience, rules, social profiles, calendar), in French.
 
 ## Add a language
 
@@ -29,7 +32,8 @@ A recipe without a block for a language is simply left out of that language.
 
 ## Before going live
 
-- Set `url` in `content/site.js` (needed for the sitemap, canonical and hreflang links).
 - Set `newsletterAction` to the form address of the email tool; until then the form collects nothing.
 - Complete the privacy page (data controller, email tool) and have the Italian texts read by a native speaker.
 - Add photos: the recipe cards have none yet.
+
+Fonts: Fraunces, under the SIL Open Font License.

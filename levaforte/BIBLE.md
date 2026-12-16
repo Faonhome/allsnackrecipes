@@ -74,8 +74,34 @@ Déclinaisons possibles : « Levaforte Cucina » pour le média, « Levaforte »
 
 ### 2.4 Identité visuelle
 
-- Fond crème, terracotta pour les boutons, vert olive pour les accents.
-- Titres en serif, texte en sans-serif système, corps de 18 px au minimum.
+**Logo.** Un bol d'où sortent deux feuilles, dans un disque : la cuisine et ce qui pousse. Le nom s'écrit en deux graisses, « Leva » fin et « forte » très gras : la promesse se lit dans le dessin des lettres.
+
+| Fichier (`brand/`) | Usage |
+|---|---|
+| `logo.svg`, `logo.png` | Logo complet sur fond clair |
+| `logo-white.svg`, `logo-white.png` | Logo complet sur fond terracotta ou sur photo sombre |
+| `symbol.svg` | Symbole seul : icône du site, petit format |
+| `avatar.png` (1080 × 1080) | Photo de profil Facebook, Instagram, TikTok, YouTube |
+| `facebook-cover.png` (1640 × 624) | Couverture de la page et du groupe Facebook |
+| `youtube-banner.png` (2560 × 1440) | Bannière YouTube |
+| `static/og.png` (1200 × 630) | Image affichée quand une page du site est partagée |
+
+**Couleurs**
+
+| Nom | Code | Usage |
+|---|---|---|
+| Terracotta | `#a8452a` | Logo, boutons, mot « forte » |
+| Olive | `#5f6f3a` | Accents, bandeaux |
+| Crème | `#fbf6ee` | Fond |
+| Encre | `#2b2420` | Texte |
+
+**Polices.** Fraunces pour les titres et le logo (licence libre OFL, fichiers dans `brand/type/`) ; police système sans empattement pour le texte, 18 px au minimum.
+
+**Règles d'usage**
+
+- Ne pas déformer le logo, ni changer ses couleurs, ni le poser sur une photo chargée.
+- Laisser autour du logo un vide égal à la moitié de la hauteur du symbole.
+- Sur les vidéos : symbole seul en bas à droite, petit.
 - Aucune police externe ni outil de suivi chargé sans consentement.
 
 ---
@@ -198,7 +224,9 @@ Aucun jugement avant environ 1 000 emails et 30 ventes.
 
 - **Technique :** site statique, généré par `node build.js` dans `public/`, sans dépendance.
 - **Langues :** italien (par défaut), français, espagnol, anglais. Une langue vit dans son dossier (`/it/`, `/fr/`...), avec des adresses traduites.
-- **Pages :** accueil, liste des recettes, recette, guide gratuit, à propos, confidentialité.
+- **Pages :** accueil, liste des recettes, recette, série « Feste leggere », guide gratuit, à propos, confidentialité.
+- **Contenu :** 21 recettes par langue (6 de tous les jours, 15 de la série des fêtes).
+- **PDF et visuels :** générés par `node guide/make-pdfs.js` (guide gratuit, livret des fêtes, images de marque).
 - **Ajouter une langue ou une recette :** voir `README.md`.
 - **Contrôle :** la génération s'arrête si une recette est incomplète dans une langue.
 
@@ -211,6 +239,7 @@ Aucun jugement avant environ 1 000 emails et 30 ventes.
 | 1 | Vérifier la marque Levaforte, réserver `levaforte.it` et les comptes sociaux | Toi |
 | 1 | Mettre le site en ligne sur Cloudflare Pages | Toi |
 | 2 | PDF « 7 cene leggere » : fait (`static/7-cene-leggere.pdf`, 7 pages) ; à faire relire par une native | Fait |
+| 2 | Créer les comptes sociaux avec les fiches de l'annexe D et publier selon l'annexe E | Toi |
 | 3 | Choisir l'outil d'email et brancher le formulaire | Toi, puis site |
 | 4 | Faire relire l'italien par une native | Toi |
 | 5 | Photos ou captures vidéo pour les recettes | Toi |
@@ -235,6 +264,97 @@ Aucun jugement avant environ 1 000 emails et 30 ventes.
 - [ ] La publicité mène au guide ou au programme, jamais à un lien affilié.
 - [ ] Le texte ne désigne pas l'état de santé de la lectrice.
 - [ ] Un plafond de dépense est fixé avant le lancement.
+
+## Annexe D. Fiches des profils sociaux
+
+Identifiant visé partout : **@levaforte**. S'il est pris : `@levaforte.cucina`, puis `@levaforte.it`. Disponibilité non vérifiée.
+Photo de profil : `brand/avatar.png` sur tous les réseaux.
+Lien partout : `https://levaforte.com/it/guida-gratuita/`
+
+### Facebook (page)
+
+- **Nom :** Levaforte
+- **Catégorie :** Cucina (ou « Sito web di cucina »)
+- **Présentation (101 caractères au plus) :** Cene leggere e ricche di proteine per le donne dopo i 50. Una ricetta al giorno.
+- **Couverture :** `brand/facebook-cover.png`
+- **Bouton :** « Iscriviti » vers le guide gratuit
+
+### Facebook (groupe, à ouvrir vers 300 abonnées)
+
+- **Nom :** Levaforte · Cucina leggera dopo i 50
+- **Description :** Un gruppo per scambiarci ricette leggere, idee per la cena e piccole abitudini che fanno stare bene dopo i 50. Niente diete estreme, niente giudizi. Non diamo consigli medici: per la salute, parla sempre con il tuo medico.
+- **Règles :** rispetto, niente pubblicità, niente consigli medici.
+
+### Instagram
+
+- **Nom :** Levaforte · Cucina dopo i 50
+- **Bio (150 caractères au plus) :**
+
+```
+Pancia leggera, corpo forte 🌿
+Cene leggere e ricche di proteine per le donne dopo i 50.
+Una ricetta al giorno.
+👇 7 cene leggere, gratis
+```
+
+- **Catégorie :** Cucina
+- **Stories à la une :** Ricette · Feste · Guida gratis
+
+### TikTok
+
+- **Nom :** Levaforte
+- **Bio (80 caractères au plus) :** Cene leggere e proteiche per donne dopo i 50. Una ricetta al giorno 🌿
+
+### YouTube (pour les Shorts)
+
+- **Nom :** Levaforte
+- **Description :** Cucina per le donne dopo i 50: cene leggere e piatti ricchi di proteine, con ingredienti semplici e pronti in 30 minuti. Una ricetta nuova ogni giorno. Guida gratuita «7 cene leggere» su levaforte.com.
+- **Bannière :** `brand/youtube-banner.png`
+
+### Modèle de légende pour une vidéo recette
+
+```
+[Nome della ricetta] 🍽️
+Pronta in [X] minuti, circa [Y] g di proteine a porzione.
+
+Ingredienti per 2:
+[lista]
+
+La ricetta completa è su levaforte.com
+Salva il video per stasera 💛
+
+#cenaleggera #ricetteleggere #ricetteproteiche #ricettefacili #cucinaitaliana #dopoi50
+```
+
+Demander d'enregistrer la vidéo plutôt que de « liker » : les enregistrements sont le chiffre que l'on suit.
+
+## Annexe E. Calendrier « Feste leggere », du 17 au 31 décembre
+
+Une vidéo par jour, même recette sur Facebook, Instagram, TikTok et YouTube Shorts. Les 15 recettes sont déjà sur le site et dans le livret `feste-leggere.pdf`.
+
+| Date | Jour | Recette | Angle de la vidéo |
+|---|---|---|---|
+| 17 déc. | 1 | Crema di zucca e cannellini | Lancement de la série |
+| 18 déc. | 2 | Zuppa di ceci e cavolo nero | La soupe des soirs froids |
+| 19 déc. | 3 | Filetti di orata con carciofi | Répétition avant la Vigilia |
+| 20 déc. | 4 | Tartine di segale, salmone e ricotta | L'antipasto en 10 minutes |
+| 21 déc. | 5 | Involtini di bresaola, ricotta e rucola | Sans cuisson |
+| 22 déc. | 6 | Pastina in brodo con pollo | Le plat qui réconforte |
+| 23 déc. | 7 | Calamari in umido con piselli | Idée pour la Vigilia |
+| 24 déc. | 8 | Gamberi al forno agli agrumi | La Vigilia |
+| 25 déc. | 9 | Scaloppine di tacchino all'arancia | Le plat de Noël qui ne pèse pas |
+| 26 déc. | 10 | Frittata del giorno dopo | Santo Stefano, on ne jette rien |
+| 27 déc. | 11 | Zuppa di orzo e verdure | Repartir après les fêtes |
+| 28 déc. | 12 | Insalata di ceci, tonno e cipolla rossa | Dix minutes, tout du placard |
+| 29 déc. | 13 | Vellutata di cavolfiore con uova | Crémeux sans crème |
+| 30 déc. | 14 | Pollo alla cacciatora leggero | Le classique du dimanche |
+| 31 déc. | 15 | Lenticchie in umido di Capodanno | Les lentilles qui portent bonheur |
+
+**Les PDF de la période**
+
+- Dès le 17 décembre : « 7 cene leggere », le guide gratuit permanent.
+- Le 22 décembre : annoncer le livret « Feste leggere » (15 recettes), à temps pour les courses de Noël.
+- Début janvier : un troisième PDF sur le thème « ripartire dopo le feste », à écrire.
 
 ## Annexe C. Sources
 

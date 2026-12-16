@@ -1,3 +1,5 @@
+@font-face { font-family: 'Fraunces'; src: url('fraunces-600.woff2') format('woff2'); font-weight: 600 700; font-display: swap; }
+
 :root {
   --bg: #fbf6ee;
   --paper: #ffffff;
@@ -8,7 +10,7 @@
   --brand-dark: #873520;
   --olive: #5f6f3a;
   --accent: var(--brand);
-  --serif: Georgia, 'Times New Roman', serif;
+  --serif: 'Fraunces', Georgia, 'Times New Roman', serif;
   --sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 }
 
@@ -22,7 +24,7 @@ body {
 }
 a { color: var(--brand-dark); }
 a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--olive); outline-offset: 2px; }
-h1, h2, h3 { font-family: var(--serif); line-height: 1.2; margin: 0 0 .5em; text-wrap: balance; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; margin: 0 0 .5em; text-wrap: balance; }
 h1 { font-size: clamp(2rem, 5vw, 3rem); }
 h2 { font-size: 1.6rem; }
 h3 { font-size: 1.2rem; }
@@ -37,8 +39,8 @@ p { margin: 0 0 1em; }
 .top { background: var(--paper); border-bottom: 1px solid var(--line); }
 .top-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; padding-top: 14px; padding-bottom: 14px; }
 .brand { text-decoration: none; color: var(--ink); display: flex; flex-direction: column; line-height: 1.2; }
-.brand strong { font-family: var(--serif); font-size: 1.5rem; color: var(--brand-dark); }
-.brand span { font-size: .9rem; color: var(--muted); }
+.brand svg { height: 44px; width: auto; display: block; }
+.brand span { font-size: .85rem; color: var(--muted); margin: 2px 0 0 54px; }
 .top nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; }
 .top nav a:not(.btn) { color: var(--ink); text-decoration: none; font-weight: 600; padding: 8px 0; }
 .top nav a:not(.btn):hover { text-decoration: underline; }
@@ -85,7 +87,9 @@ p { margin: 0 0 1em; }
 .card:hover { border-color: var(--accent); box-shadow: 0 4px 14px rgba(60, 40, 20, .08); }
 .card-band { flex: 0 0 12px; background: var(--accent); }
 .card-body { display: flex; flex-direction: column; gap: 8px; padding: 20px; }
-.card strong { font-family: var(--serif); font-size: 1.3rem; line-height: 1.25; }
+.card strong { font-family: var(--serif); font-weight: 600; font-size: 1.3rem; line-height: 1.25; }
+.badge { order: -1; align-self: flex-start; font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+.more { margin: 24px 0 0; }
 .meta { font-size: .95rem; color: var(--muted); }
 
 /* Guide band */

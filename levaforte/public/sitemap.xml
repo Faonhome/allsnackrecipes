@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://levaforte.com/it/</loc></url>
   <url><loc>https://levaforte.com/it/ricette/</loc></url>
+  <url><loc>https://levaforte.com/it/feste-leggere/</loc></url>
   <url><loc>https://levaforte.com/it/guida-gratuita/</loc></url>
   <url><loc>https://levaforte.com/it/chi-siamo/</loc></url>
   <url><loc>https://levaforte.com/it/privacy/</loc></url>
@@ -11,8 +12,24 @@
   <url><loc>https://levaforte.com/it/ricette/merluzzo-al-cartoccio/</loc></url>
   <url><loc>https://levaforte.com/it/ricette/insalata-tiepida-lenticchie-finocchio-arancia/</loc></url>
   <url><loc>https://levaforte.com/it/ricette/pollo-al-limone-con-zucchine/</loc></url>
+  <url><loc>https://levaforte.com/it/ricette/crema-di-zucca-e-cannellini/</loc></url>
+  <url><loc>https://levaforte.com/it/ricette/zuppa-di-ceci-e-cavolo-nero/</loc></url>
+  <url><loc>https://levaforte.com/it/ricette/filetti-di-orata-con-carciofi/</loc></url>
+  <url><loc>https://levaforte.com/it/ricette/tartine-di-segale-salmone-e-ricotta/</loc></url>
+  <url><loc>https://levaforte.com/it/ricette/involtini-di-bresaola-ricotta-e-rucola/</loc></url>
+  <url><loc>https://levaforte.com/it/ricette/pastina-in-brodo-con-pollo-e-verdure/</loc></url>
+  <url><loc>https://levaforte.com/it/ricette/calamari-in-umido-con-piselli/</loc></url>
+  <url><loc>https://levaforte.com/it/ricette/gamberi-al-forno-agli-agrumi/</loc></url>
+  <url><loc>https://levaforte.com/it/ricette/scaloppine-di-tacchino-all-arancia/</loc></url>
+  <url><loc>https://levaforte.com/it/ricette/frittata-del-giorno-dopo/</loc></url>
+  <url><loc>https://levaforte.com/it/ricette/zuppa-di-orzo-e-verdure/</loc></url>
+  <url><loc>https://levaforte.com/it/ricette/insalata-di-ceci-tonno-e-cipolla-rossa/</loc></url>
+  <url><loc>https://levaforte.com/it/ricette/vellutata-di-cavolfiore-con-uova-e-nocciole/</loc></url>
+  <url><loc>https://levaforte.com/it/ricette/pollo-alla-cacciatora-leggero/</loc></url>
+  <url><loc>https://levaforte.com/it/ricette/lenticchie-in-umido-di-capodanno/</loc></url>
   <url><loc>https://levaforte.com/fr/</loc></url>
   <url><loc>https://levaforte.com/fr/recettes/</loc></url>
+  <url><loc>https://levaforte.com/fr/fetes-legeres/</loc></url>
   <url><loc>https://levaforte.com/fr/guide-gratuit/</loc></url>
   <url><loc>https://levaforte.com/fr/a-propos/</loc></url>
   <url><loc>https://levaforte.com/fr/confidentialite/</loc></url>
@@ -22,8 +39,24 @@
   <url><loc>https://levaforte.com/fr/recettes/cabillaud-en-papillote/</loc></url>
   <url><loc>https://levaforte.com/fr/recettes/salade-tiede-lentilles-fenouil-orange/</loc></url>
   <url><loc>https://levaforte.com/fr/recettes/poulet-au-citron-et-courgettes/</loc></url>
+  <url><loc>https://levaforte.com/fr/recettes/creme-de-courge-et-haricots-blancs/</loc></url>
+  <url><loc>https://levaforte.com/fr/recettes/soupe-de-pois-chiches-et-chou-kale/</loc></url>
+  <url><loc>https://levaforte.com/fr/recettes/filets-de-daurade-aux-artichauts/</loc></url>
+  <url><loc>https://levaforte.com/fr/recettes/tartines-de-seigle-saumon-et-ricotta/</loc></url>
+  <url><loc>https://levaforte.com/fr/recettes/roules-de-bresaola-ricotta-et-roquette/</loc></url>
+  <url><loc>https://levaforte.com/fr/recettes/bouillon-de-poulet-petites-pates-et-legumes/</loc></url>
+  <url><loc>https://levaforte.com/fr/recettes/calamars-mijotes-aux-petits-pois/</loc></url>
+  <url><loc>https://levaforte.com/fr/recettes/crevettes-au-four-aux-agrumes/</loc></url>
+  <url><loc>https://levaforte.com/fr/recettes/escalopes-de-dinde-a-l-orange/</loc></url>
+  <url><loc>https://levaforte.com/fr/recettes/frittata-du-lendemain/</loc></url>
+  <url><loc>https://levaforte.com/fr/recettes/soupe-d-orge-et-legumes/</loc></url>
+  <url><loc>https://levaforte.com/fr/recettes/salade-de-pois-chiches-thon-et-oignon-rouge/</loc></url>
+  <url><loc>https://levaforte.com/fr/recettes/veloute-de-chou-fleur-oeufs-et-noisettes/</loc></url>
+  <url><loc>https://levaforte.com/fr/recettes/poulet-chasseur-a-l-italienne-leger/</loc></url>
+  <url><loc>https://levaforte.com/fr/recettes/lentilles-mijotees-du-nouvel-an/</loc></url>
   <url><loc>https://levaforte.com/es/</loc></url>
   <url><loc>https://levaforte.com/es/recetas/</loc></url>
+  <url><loc>https://levaforte.com/es/fiestas-ligeras/</loc></url>
   <url><loc>https://levaforte.com/es/guia-gratuita/</loc></url>
   <url><loc>https://levaforte.com/es/quienes-somos/</loc></url>
   <url><loc>https://levaforte.com/es/privacidad/</loc></url>
@@ -33,8 +66,24 @@
   <url><loc>https://levaforte.com/es/recetas/bacalao-en-papillote/</loc></url>
   <url><loc>https://levaforte.com/es/recetas/ensalada-templada-lentejas-hinojo-naranja/</loc></url>
   <url><loc>https://levaforte.com/es/recetas/pollo-al-limon-con-calabacin/</loc></url>
+  <url><loc>https://levaforte.com/es/recetas/crema-de-calabaza-y-alubias/</loc></url>
+  <url><loc>https://levaforte.com/es/recetas/sopa-de-garbanzos-y-col-kale/</loc></url>
+  <url><loc>https://levaforte.com/es/recetas/filetes-de-dorada-con-alcachofas/</loc></url>
+  <url><loc>https://levaforte.com/es/recetas/tostas-de-centeno-salmon-y-ricotta/</loc></url>
+  <url><loc>https://levaforte.com/es/recetas/rollitos-de-bresaola-ricotta-y-rucula/</loc></url>
+  <url><loc>https://levaforte.com/es/recetas/sopa-de-pollo-con-pasta-fina-y-verduras/</loc></url>
+  <url><loc>https://levaforte.com/es/recetas/calamares-guisados-con-guisantes/</loc></url>
+  <url><loc>https://levaforte.com/es/recetas/gambas-al-horno-con-citricos/</loc></url>
+  <url><loc>https://levaforte.com/es/recetas/escalopines-de-pavo-a-la-naranja/</loc></url>
+  <url><loc>https://levaforte.com/es/recetas/frittata-del-dia-siguiente/</loc></url>
+  <url><loc>https://levaforte.com/es/recetas/sopa-de-cebada-y-verduras/</loc></url>
+  <url><loc>https://levaforte.com/es/recetas/ensalada-de-garbanzos-atun-y-cebolla-morada/</loc></url>
+  <url><loc>https://levaforte.com/es/recetas/crema-de-coliflor-con-huevo-y-avellanas/</loc></url>
+  <url><loc>https://levaforte.com/es/recetas/pollo-a-la-cazadora-ligero/</loc></url>
+  <url><loc>https://levaforte.com/es/recetas/lentejas-guisadas-de-ano-nuevo/</loc></url>
   <url><loc>https://levaforte.com/en/</loc></url>
   <url><loc>https://levaforte.com/en/recipes/</loc></url>
+  <url><loc>https://levaforte.com/en/light-holidays/</loc></url>
   <url><loc>https://levaforte.com/en/free-guide/</loc></url>
   <url><loc>https://levaforte.com/en/about/</loc></url>
   <url><loc>https://levaforte.com/en/privacy/</loc></url>
@@ -44,4 +93,19 @@
   <url><loc>https://levaforte.com/en/recipes/cod-parcels-tomatoes-olives/</loc></url>
   <url><loc>https://levaforte.com/en/recipes/warm-lentil-fennel-orange-salad/</loc></url>
   <url><loc>https://levaforte.com/en/recipes/lemon-chicken-with-courgettes/</loc></url>
+  <url><loc>https://levaforte.com/en/recipes/pumpkin-and-cannellini-soup/</loc></url>
+  <url><loc>https://levaforte.com/en/recipes/chickpea-and-kale-soup/</loc></url>
+  <url><loc>https://levaforte.com/en/recipes/pan-fried-sea-bream-with-artichokes/</loc></url>
+  <url><loc>https://levaforte.com/en/recipes/rye-toasts-with-salmon-and-ricotta/</loc></url>
+  <url><loc>https://levaforte.com/en/recipes/bresaola-ricotta-and-rocket-rolls/</loc></url>
+  <url><loc>https://levaforte.com/en/recipes/chicken-broth-with-small-pasta-and-vegetables/</loc></url>
+  <url><loc>https://levaforte.com/en/recipes/squid-stew-with-peas/</loc></url>
+  <url><loc>https://levaforte.com/en/recipes/citrus-baked-prawns/</loc></url>
+  <url><loc>https://levaforte.com/en/recipes/turkey-escalopes-with-orange/</loc></url>
+  <url><loc>https://levaforte.com/en/recipes/day-after-frittata/</loc></url>
+  <url><loc>https://levaforte.com/en/recipes/barley-and-vegetable-soup/</loc></url>
+  <url><loc>https://levaforte.com/en/recipes/chickpea-tuna-and-red-onion-salad/</loc></url>
+  <url><loc>https://levaforte.com/en/recipes/cauliflower-soup-with-eggs-and-hazelnuts/</loc></url>
+  <url><loc>https://levaforte.com/en/recipes/light-chicken-cacciatore/</loc></url>
+  <url><loc>https://levaforte.com/en/recipes/new-year-braised-lentils/</loc></url>
 </urlset>

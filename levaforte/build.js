@@ -4,7 +4,8 @@
 const fs = require('fs');
 const path = require('path');
 const { site, ui } = require('./content/site.js');
-const recipes = require('./content/recipes.js');
+const recipes = require('./content/recipes.js').concat(require('./content/recipes-feste.js'));
+const logo = fs.readFileSync(path.join(__dirname, 'brand', 'logo.svg'), 'utf8').replace(/ width="\d+" height="\d+"/, '').trim();
 
 const OUT = path.join(__dirname, 'public');
 const STATIC = path.join(__dirname, 'static');
@@ -37,12 +38,15 @@ for (const lang of site.languages) {
 const pageSegs = {
   home: (l) => [l],
   recipes: (l) => [l, ui[l].slugs.recipes],
+  series: (l) => [l, ui[l].slugs.series],
   guide: (l) => [l, ui[l].slugs.guide],
   about: (l) => [l, ui[l].slugs.about],
   privacy: (l) => [l, ui[l].slugs.privacy],
 };
 const recipeSegs = (r, l) => [l, ui[l].slugs.recipes, r.t[l].slug];
 const recipesIn = (l) => recipes.filter((r) => r.t[l]);
+const seriesIn = (l) => recipesIn(l).filter((r) => r.series).sort((a, b) => a.day - b.day);
+const everydayIn = (l) => recipesIn(l).filter((r) => !r.series);
 
 function write(segs, html) {
   const dir = path.join(OUT, ...segs);
@@ -85,6 +89,9 @@ ${altTags}
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:locale" content="${t.locale.replace('-', '_')}">
+<meta property="og:site_name" content="${esc(site.name)}">
+${site.url ? `<meta property="og:image" content="${site.url}/og.png">\n<meta name="twitter:card" content="summary_large_image">` : ''}
+<link rel="preload" href="${root}fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="${root}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${root}style.css">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
@@ -92,7 +99,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 <body>
 <header class="top">
   <div class="wrap top-in">
-    <a class="brand" href="${link(pageSegs.home(lang))}"><strong>${esc(site.name)}</strong><span>${esc(t.tagline)}</span></a>
+    <a class="brand" href="${link(pageSegs.home(lang))}">${logo}<span>${esc(t.tagline)}</span></a>
     <nav aria-label="Menu">
       <a href="${link(pageSegs.recipes(lang))}">${esc(t.nav.recipes)}</a>
       <a href="${link(pageSegs.about(lang))}">${esc(t.nav.about)}</a>
@@ -131,6 +138,7 @@ function card(r, lang, fromSegs) {
   <span class="card-band" aria-hidden="true"></span>
   <span class="card-body">
     <strong>${esc(x.title)}</strong>
+    ${r.series ? `<span class="badge">${esc(t.series.day)} ${r.day}</span>` : ''}
     <span class="meta">${r.time} ${esc(t.recipe.minutes)} · ${esc(t.recipe.approx)} ${r.protein} g ${esc(t.recipe.protein)}</span>
   </span>
 </a>`;
@@ -172,6 +180,14 @@ for (const lang of site.languages) {
   </div>
 </section>
 <section class="wrap block">
+  <h2>${esc(t.series.h1)}</h2>
+  <p class="lead">${esc(t.series.lead)}</p>
+  <div class="grid">
+    ${seriesIn(lang).slice(0, 6).map((r) => card(r, lang, segs)).join('\n    ')}
+  </div>
+  <p class="more"><a class="btn ghost" href="${rel(segs, pageSegs.series(lang))}">${esc(t.series.all)}</a></p>
+</section>
+<section class="wrap block">
   <h2>${esc(t.home.pillarsTitle)}</h2>
   <div class="pillars">
     ${t.home.pillars.map(([h, p]) => `<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('\n    ')}
@@ -180,7 +196,7 @@ for (const lang of site.languages) {
 <section class="wrap block">
   <h2>${esc(t.home.latest)}</h2>
   <div class="grid">
-    ${list.map((r) => card(r, lang, segs)).join('\n    ')}
+    ${everydayIn(lang).map((r) => card(r, lang, segs)).join('\n    ')}
   </div>
 </section>
 ${guideBand(lang, segs)}`;
@@ -203,14 +219,32 @@ ${guideBand(lang, segs)}`;
     count++;
   }
 
+  // Holiday series
+  {
+    const segs = pageSegs.series(lang);
+    const body = `<section class="wrap block first">
+  <h1>${esc(t.series.h1)}</h1>
+  <p class="lead">${esc(t.series.lead)}</p>
+  <div class="grid">
+    ${seriesIn(lang).map((r) => card(r, lang, segs)).join('\n    ')}
+  </div>
+  ${t.series.pdf ? `<p class="more"><a class="btn" href="${'../'.repeat(segs.length)}${t.series.pdfFile}">${esc(t.series.pdf)}</a></p>` : ''}
+</section>
+${guideBand(lang, segs)}`;
+    write(segs, layout({ lang, segs, alternates: alternatesFor('series'), title: `${t.series.title} | ${site.name}`, desc: t.series.desc, body }));
+    count++;
+  }
+
   // Recipes
   for (const r of list) {
     const x = r.t[lang];
     const segs = recipeSegs(r, lang);
     const alternates = Object.fromEntries(site.languages.filter((l) => r.t[l]).map((l) => [l, recipeSegs(r, l)]));
-    const others = list.filter((o) => o !== r).slice(0, 3);
+    const pool = (r.series ? seriesIn(lang) : everydayIn(lang)).filter((o) => o !== r);
+    const at = r.series ? pool.findIndex((o) => o.day > r.day) : 0;
+    const others = pool.slice(Math.max(at, 0)).concat(pool).slice(0, 3);
     const body = `<article class="wrap block first recipe" style="--accent:${r.color}">
-  <p class="crumb"><a href="${rel(segs, pageSegs.recipes(lang))}">← ${esc(t.recipe.back)}</a></p>
+  <p class="crumb"><a href="${rel(segs, pageSegs.recipes(lang))}">← ${esc(t.recipe.back)}</a>${r.series ? ` · <a href="${rel(segs, pageSegs.series(lang))}">${esc(t.series.h1)}, ${esc(t.series.day.toLowerCase())} ${r.day}</a>` : ''}</p>
   <h1>${esc(x.title)}</h1>
   <p class="lead">${esc(x.intro)}</p>
   <ul class="facts">

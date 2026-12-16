@@ -19,7 +19,7 @@ const ui = {
   it: {
     langName: 'Italiano',
     locale: 'it-IT',
-    slugs: { recipes: 'ricette', guide: 'guida-gratuita', about: 'chi-siamo', privacy: 'privacy' },
+    slugs: { recipes: 'ricette', guide: 'guida-gratuita', about: 'chi-siamo', privacy: 'privacy', series: 'feste-leggere' },
     tagline: 'Cucina per donne dopo i 50',
     nav: { recipes: 'Ricette', guide: 'Guida gratuita', about: 'Chi siamo' },
     home: {
@@ -36,6 +36,16 @@ const ui = {
         ['Proteine a ogni pasto', 'Uova, legumi, pesce, latticini: per sostenere i muscoli.'],
         ['Cucina di casa', 'Niente ingredienti introvabili, niente diete estreme.'],
       ],
+    },
+    series: {
+      title: 'Feste leggere: 15 ricette fino a Capodanno',
+      desc: 'Quindici ricette leggere e ricche di proteine per le feste: dalla Vigilia a Capodanno, antipasti, piatti di pesce e zuppe per ripartire.',
+      h1: 'Feste leggere',
+      lead: 'Una ricetta al giorno fino a Capodanno: antipasti veloci, piatti di pesce per la Vigilia, un secondo per Natale e le zuppe per ripartire.',
+      day: 'Giorno',
+      all: 'Vedi tutte le 15 ricette',
+      pdf: 'Scarica il ricettario in PDF',
+      pdfFile: 'feste-leggere.pdf',
     },
     recipes: {
       title: 'Ricette leggere e proteiche',
@@ -107,7 +117,7 @@ const ui = {
   fr: {
     langName: 'Français',
     locale: 'fr-FR',
-    slugs: { recipes: 'recettes', guide: 'guide-gratuit', about: 'a-propos', privacy: 'confidentialite' },
+    slugs: { recipes: 'recettes', guide: 'guide-gratuit', about: 'a-propos', privacy: 'confidentialite', series: 'fetes-legeres' },
     tagline: 'La cuisine des femmes après 50 ans',
     nav: { recipes: 'Recettes', guide: 'Guide gratuit', about: 'À propos' },
     home: {
@@ -124,6 +134,14 @@ const ui = {
         ['Des protéines à chaque repas', 'Œufs, légumineuses, poisson, laitages : pour soutenir les muscles.'],
         ['Cuisine de tous les jours', 'Pas d’ingrédients introuvables, pas de régime extrême.'],
       ],
+    },
+    series: {
+      title: 'Fêtes légères : 15 recettes jusqu’au Nouvel An',
+      desc: 'Quinze recettes légères et riches en protéines pour les fêtes : du réveillon au Nouvel An, entrées, poissons et soupes pour repartir.',
+      h1: 'Fêtes légères',
+      lead: 'Une recette par jour jusqu’au Nouvel An : entrées rapides, poissons pour le réveillon, un plat pour Noël et des soupes pour repartir.',
+      day: 'Jour',
+      all: 'Voir les 15 recettes',
     },
     recipes: {
       title: 'Recettes légères et protéinées',
@@ -195,7 +213,7 @@ const ui = {
   es: {
     langName: 'Español',
     locale: 'es-ES',
-    slugs: { recipes: 'recetas', guide: 'guia-gratuita', about: 'quienes-somos', privacy: 'privacidad' },
+    slugs: { recipes: 'recetas', guide: 'guia-gratuita', about: 'quienes-somos', privacy: 'privacidad', series: 'fiestas-ligeras' },
     tagline: 'Cocina para mujeres después de los 50',
     nav: { recipes: 'Recetas', guide: 'Guía gratuita', about: 'Quiénes somos' },
     home: {
@@ -212,6 +230,14 @@ const ui = {
         ['Proteínas en cada comida', 'Huevos, legumbres, pescado, lácteos: para cuidar los músculos.'],
         ['Cocina de casa', 'Sin ingredientes difíciles de encontrar, sin dietas extremas.'],
       ],
+    },
+    series: {
+      title: 'Fiestas ligeras: 15 recetas hasta Año Nuevo',
+      desc: 'Quince recetas ligeras y ricas en proteínas para las fiestas: de Nochebuena a Año Nuevo, entrantes, pescados y sopas para retomar el ritmo.',
+      h1: 'Fiestas ligeras',
+      lead: 'Una receta al día hasta Año Nuevo: entrantes rápidos, pescados para Nochebuena, un plato para Navidad y sopas para retomar el ritmo.',
+      day: 'Día',
+      all: 'Ver las 15 recetas',
     },
     recipes: {
       title: 'Recetas ligeras y proteicas',
@@ -283,7 +309,7 @@ const ui = {
   en: {
     langName: 'English',
     locale: 'en-GB',
-    slugs: { recipes: 'recipes', guide: 'free-guide', about: 'about', privacy: 'privacy' },
+    slugs: { recipes: 'recipes', guide: 'free-guide', about: 'about', privacy: 'privacy', series: 'light-holidays' },
     tagline: 'Cooking for women over 50',
     nav: { recipes: 'Recipes', guide: 'Free guide', about: 'About' },
     home: {
@@ -300,6 +326,14 @@ const ui = {
         ['Protein at every meal', 'Eggs, pulses, fish, dairy: to support your muscles.'],
         ['Home cooking', 'No hard-to-find ingredients, no extreme diets.'],
       ],
+    },
+    series: {
+      title: 'Light holidays: 15 recipes until New Year',
+      desc: 'Fifteen light, protein-rich recipes for the holidays: from Christmas Eve to New Year, starters, fish dishes and soups to reset.',
+      h1: 'Light holidays',
+      lead: 'One recipe a day until New Year: quick starters, fish for Christmas Eve, a main for Christmas Day and soups to reset.',
+      day: 'Day',
+      all: 'See all 15 recipes',
     },
     recipes: {
       title: 'Light, protein-rich recipes',
