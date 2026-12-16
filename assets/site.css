@@ -122,6 +122,7 @@ button.btn{border:0;cursor:pointer;font-family:inherit}button.btn.ghost{border:1
 table.sortable td:nth-child(2){min-width:190px}
 @media (max-width:900px){.cols aside{order:-1}}
 table.cost{min-width:0}table.cost td.num{white-space:nowrap;text-align:right}table.cost tr.sum td{font-weight:700;background:#FDF3E6}
+.recipe-video{margin:14px 0;max-width:340px}.recipe-video video{width:100%;height:auto;border-radius:12px;display:block;background:#0c0c0c}
 .stepshots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:start;margin:6px 0 10px}.stepshots img{width:100%;height:auto;border-radius:12px;display:block}
 a.zoom{display:block;cursor:zoom-in;border-radius:16px}a.zoom:focus-visible{outline:4px solid var(--tomato);outline-offset:3px}
 .card-img,.feature-img{display:block;overflow:hidden}
