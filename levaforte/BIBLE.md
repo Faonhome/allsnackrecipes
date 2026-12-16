@@ -104,6 +104,20 @@ Déclinaisons possibles : « Levaforte Cucina » pour le média, « Levaforte »
 - Sur les vidéos : symbole seul en bas à droite, petit.
 - Aucune police externe ni outil de suivi chargé sans consentement.
 
+### 2.5 Règles de lisibilité pour les plus de 50 ans
+
+Ces règles s'appliquent au site, aux PDF et aux visuels.
+
+- **Taille :** texte courant à 20 px au minimum sur le site ; un bouton « Testo più grande » passe à 24 px et le choix est mémorisé.
+- **Contraste :** texte foncé sur fond clair ; aucun texte gris clair, aucun texte en couleur vive sur blanc.
+- **Zones de toucher :** boutons et liens du menu de 48 px de haut au minimum, bien espacés.
+- **Liens :** toujours soulignés, jamais signalés par la couleur seule.
+- **Navigation :** quatre entrées au plus, toujours visibles (pas de menu caché), page en cours marquée, fil d'Ariane sur chaque page.
+- **Recettes :** ingrédients à cocher, étapes numérotées en gros, bouton pour imprimer.
+- **Images :** un dessin simple par type de plat tant qu'il n'y a pas de photo ; une photo par recette dès que possible, nette, de près, sur fond clair.
+- **Mouvement :** aucune animation, aucun carrousel, aucune fenêtre qui s'ouvre toute seule.
+- **Mots :** phrases courtes, mots de tous les jours, une seule action demandée par écran.
+
 ---
 
 ## 3. L'audience

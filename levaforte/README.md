@@ -15,7 +15,8 @@ The pages are written to `public/`. That folder is what gets hosted.
 
 - `content/site.js`: site name, public address, list of languages, every interface text.
 - `content/recipes.js`: the recipes, with one text block per language.
-- `static/`: style, script and icon, copied as is.
+- `content/illustrations.js`: the drawings shown on recipes that have no photo yet.
+- `static/`: style, script, icon, PDFs and photos, copied as is. The style follows the readability rules for readers over 50 (BIBLE.md, section 2.5).
 - `build.js`: the page generator, no dependencies.
 - `content/recipes-feste.js`: the 15 holiday recipes (series "Feste leggere").
 - `content/guide.js` and `guide/make-pdfs.js`: `node guide/make-pdfs.js` writes the free guide, the holiday booklet and the brand images (needs Playwright with Chromium). The results are committed, so the site build itself needs nothing.
@@ -34,6 +35,6 @@ A recipe without a block for a language is simply left out of that language.
 
 - Set `newsletterAction` to the form address of the email tool; until then the form collects nothing.
 - Complete the privacy page (data controller, email tool) and have the Italian texts read by a native speaker.
-- Add photos: the recipe cards have none yet.
+- Add photos: recipes show a drawing until they have one. Put the file in `static/photos/` and add `photo: 'name.jpg'` to the recipe.
 
 Fonts: Fraunces, under the SIL Open Font License.

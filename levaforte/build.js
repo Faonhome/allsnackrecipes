@@ -5,6 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const { site, ui } = require('./content/site.js');
 const recipes = require('./content/recipes.js').concat(require('./content/recipes-feste.js'));
+const art = require('./content/illustrations.js');
 const logo = fs.readFileSync(path.join(__dirname, 'brand', 'logo.svg'), 'utf8').replace(/ width="\d+" height="\d+"/, '').trim();
 
 const OUT = path.join(__dirname, 'public');
@@ -60,7 +61,7 @@ function rel(fromSegs, toSegs) {
 }
 const abs = (segs) => site.url + '/' + segs.map((s) => s + '/').join('');
 
-function layout({ lang, segs, alternates, title, desc, body, jsonld }) {
+function layout({ lang, segs, alternates, title, desc, body, jsonld, current, crumbs }) {
   const t = ui[lang];
   const root = '../'.repeat(segs.length);
   const link = (to) => rel(segs, to);
@@ -77,11 +78,19 @@ function layout({ lang, segs, alternates, title, desc, body, jsonld }) {
         : `<a href="${link(target)}" lang="${l}" hreflang="${l}">${esc(ui[l].langName)}</a>`;
     })
     .join('');
+  const navLink = (key, label, cls = '') =>
+    `<a${cls ? ` class="${cls}"` : ''} href="${link(pageSegs[key](lang))}"${current === key ? ' aria-current="page"' : ''}>${esc(label)}</a>`;
+  const crumbHtml = crumbs
+    ? `<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="${link(pageSegs.home(lang))}">${esc(t.a11y.home)}</a>${crumbs
+        .map(([label, to]) => ` <span aria-hidden="true">›</span> ${to ? `<a href="${link(to)}">${esc(label)}</a>` : `<span aria-current="page">${esc(label)}</span>`}`)
+        .join('')}</nav>`
+    : '';
   return `<!doctype html>
 <html lang="${lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{if(localStorage.getItem('lf-text')==='big')document.documentElement.classList.add('big')}catch(e){}</script>
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 ${site.url ? `<link rel="canonical" href="${abs(segs)}">` : ''}
@@ -97,17 +106,21 @@ ${site.url ? `<meta property="og:image" content="${site.url}/og.png">\n<meta nam
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
 <body>
+<a class="skip" href="#main">${esc(t.a11y.skip)}</a>
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="${link(pageSegs.home(lang))}">${logo}<span>${esc(t.tagline)}</span></a>
-    <nav aria-label="Menu">
-      <a href="${link(pageSegs.recipes(lang))}">${esc(t.nav.recipes)}</a>
-      <a href="${link(pageSegs.about(lang))}">${esc(t.nav.about)}</a>
-      <a class="btn small" href="${link(pageSegs.guide(lang))}">${esc(t.nav.guide)}</a>
+    <button class="textsize" type="button" data-bigger="${esc(t.a11y.bigger)}" data-normal="${esc(t.a11y.normal)}"><span class="aa" aria-hidden="true">A+</span><span class="textsize-label">${esc(t.a11y.bigger)}</span></button>
+    <nav class="menu" aria-label="Menu">
+      ${navLink('recipes', t.nav.recipes)}
+      ${navLink('series', t.a11y.seriesNav)}
+      ${navLink('about', t.nav.about)}
+      ${navLink('guide', t.nav.guide, 'btn small')}
     </nav>
   </div>
 </header>
-<main>
+${crumbHtml}
+<main id="main">
 ${body}
 </main>
 <footer class="foot">
@@ -131,14 +144,21 @@ function alternatesFor(key) {
   return Object.fromEntries(site.languages.map((l) => [l, pageSegs[key](l)]));
 }
 
+// A recipe's own photo when it has one, else its drawing.
+function picture(r, x, fromSegs) {
+  return r.photo
+    ? `<img src="${'../'.repeat(fromSegs.length)}photos/${r.photo}" alt="${esc(x.title)}" loading="lazy">`
+    : art(r.id);
+}
+
 function card(r, lang, fromSegs) {
   const t = ui[lang];
   const x = r.t[lang];
   return `<a class="card" href="${rel(fromSegs, recipeSegs(r, lang))}" style="--accent:${r.color}">
-  <span class="card-band" aria-hidden="true"></span>
+  <span class="card-art">${picture(r, x, fromSegs)}</span>
   <span class="card-body">
-    <strong>${esc(x.title)}</strong>
     ${r.series ? `<span class="badge">${esc(t.series.day)} ${r.day}</span>` : ''}
+    <strong>${esc(x.title)}</strong>
     <span class="meta">${r.time} ${esc(t.recipe.minutes)} · ${esc(t.recipe.approx)} ${r.protein} g ${esc(t.recipe.protein)}</span>
   </span>
 </a>`;
@@ -160,7 +180,7 @@ function guideBand(lang, segs) {
 let count = 0;
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
-for (const f of fs.readdirSync(STATIC)) fs.copyFileSync(path.join(STATIC, f), path.join(OUT, f));
+fs.cpSync(STATIC, OUT, { recursive: true });
 
 for (const lang of site.languages) {
   const t = ui[lang];
@@ -215,7 +235,7 @@ ${guideBand(lang, segs)}`;
   </div>
 </section>
 ${guideBand(lang, segs)}`;
-    write(segs, layout({ lang, segs, alternates: alternatesFor('recipes'), title: `${t.recipes.title} | ${site.name}`, desc: t.recipes.desc, body }));
+    write(segs, layout({ lang, segs, alternates: alternatesFor('recipes'), title: `${t.recipes.title} | ${site.name}`, desc: t.recipes.desc, body, current: 'recipes', crumbs: [[t.recipes.h1]] }));
     count++;
   }
 
@@ -231,7 +251,7 @@ ${guideBand(lang, segs)}`;
   ${t.series.pdf ? `<p class="more"><a class="btn" href="${'../'.repeat(segs.length)}${t.series.pdfFile}">${esc(t.series.pdf)}</a></p>` : ''}
 </section>
 ${guideBand(lang, segs)}`;
-    write(segs, layout({ lang, segs, alternates: alternatesFor('series'), title: `${t.series.title} | ${site.name}`, desc: t.series.desc, body }));
+    write(segs, layout({ lang, segs, alternates: alternatesFor('series'), title: `${t.series.title} | ${site.name}`, desc: t.series.desc, body, current: 'series', crumbs: [[t.series.h1]] }));
     count++;
   }
 
@@ -244,9 +264,14 @@ ${guideBand(lang, segs)}`;
     const at = r.series ? pool.findIndex((o) => o.day > r.day) : 0;
     const others = pool.slice(Math.max(at, 0)).concat(pool).slice(0, 3);
     const body = `<article class="wrap block first recipe" style="--accent:${r.color}">
-  <p class="crumb"><a href="${rel(segs, pageSegs.recipes(lang))}">← ${esc(t.recipe.back)}</a>${r.series ? ` · <a href="${rel(segs, pageSegs.series(lang))}">${esc(t.series.h1)}, ${esc(t.series.day.toLowerCase())} ${r.day}</a>` : ''}</p>
-  <h1>${esc(x.title)}</h1>
-  <p class="lead">${esc(x.intro)}</p>
+  <div class="recipe-head">
+    <div>
+      ${r.series ? `<p class="badge">${esc(t.series.h1)} · ${esc(t.series.day)} ${r.day}</p>` : ''}
+      <h1>${esc(x.title)}</h1>
+      <p class="lead">${esc(x.intro)}</p>
+    </div>
+    <div class="recipe-art">${picture(r, x, segs)}</div>
+  </div>
   <ul class="facts">
     <li><strong>${r.time}</strong> ${esc(t.recipe.minutes)}</li>
     <li><strong>${r.servings}</strong> ${esc(t.recipe.servings)}</li>
@@ -256,8 +281,9 @@ ${guideBand(lang, segs)}`;
     <section>
       <h2>${esc(t.recipe.ingredients)}</h2>
       <ul class="ingredients">
-        ${x.ingredients.map((i) => `<li>${esc(i)}</li>`).join('\n        ')}
+        ${x.ingredients.map((i) => `<li><label><input type="checkbox"><span>${esc(i)}</span></label></li>`).join('\n        ')}
       </ul>
+      <p class="hint">${esc(t.a11y.hint)}</p>
     </section>
     <section>
       <h2>${esc(t.recipe.method)}</h2>
@@ -265,6 +291,7 @@ ${guideBand(lang, segs)}`;
         ${x.steps.map((s) => `<li>${esc(s)}</li>`).join('\n        ')}
       </ol>
       <p class="tip"><strong>${esc(t.recipe.tip)}.</strong> ${esc(x.tip)}</p>
+      <p><button class="btn ghost print" type="button">${esc(t.a11y.print)}</button></p>
     </section>
   </div>
 </article>
@@ -288,7 +315,7 @@ ${guideBand(lang, segs)}`;
       nutrition: { '@type': 'NutritionInformation', proteinContent: `${r.protein} g` },
       author: { '@type': 'Organization', name: site.name },
     };
-    write(segs, layout({ lang, segs, alternates, title: `${x.title} | ${site.name}`, desc: x.intro, body, jsonld }));
+    write(segs, layout({ lang, segs, alternates, title: `${x.title} | ${site.name}`, desc: x.intro, body, jsonld, current: r.series ? 'series' : 'recipes', crumbs: [r.series ? [t.series.h1, pageSegs.series(lang)] : [t.recipes.h1, pageSegs.recipes(lang)], [x.title]] }));
     count++;
   }
 
@@ -314,7 +341,7 @@ ${guideBand(lang, segs)}`;
     <p class="note">${esc(g.note)}</p>
   </form>
 </section>`;
-    write(segs, layout({ lang, segs, alternates: alternatesFor('guide'), title: `${g.title} | ${site.name}`, desc: g.desc, body }));
+    write(segs, layout({ lang, segs, alternates: alternatesFor('guide'), title: `${g.title} | ${site.name}`, desc: g.desc, body, current: 'guide', crumbs: [[t.nav.guide]] }));
     count++;
   }
 
@@ -328,7 +355,7 @@ ${guideBand(lang, segs)}`;
   <h2>${esc(a.affiliateTitle)}</h2>
   <p>${esc(a.affiliate)}</p>
 </section>`;
-    write(segs, layout({ lang, segs, alternates: alternatesFor('about'), title: `${a.title} | ${site.name}`, desc: a.desc, body }));
+    write(segs, layout({ lang, segs, alternates: alternatesFor('about'), title: `${a.title} | ${site.name}`, desc: a.desc, body, current: 'about', crumbs: [[a.h1]] }));
     count++;
   }
 
@@ -341,7 +368,7 @@ ${guideBand(lang, segs)}`;
   <p class="draft">${esc(p.draft)}</p>
   ${p.body.map(([h, x]) => `<h2>${esc(h)}</h2>\n  <p>${esc(x)}</p>`).join('\n  ')}
 </section>`;
-    write(segs, layout({ lang, segs, alternates: alternatesFor('privacy'), title: `${p.title} | ${site.name}`, desc: p.desc, body }));
+    write(segs, layout({ lang, segs, alternates: alternatesFor('privacy'), title: `${p.title} | ${site.name}`, desc: p.desc, body, crumbs: [[p.h1]] }));
     count++;
   }
 }

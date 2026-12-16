@@ -5,7 +5,7 @@
 module.exports = [
   {
     id: 'zucchini-chickpea-soup',
-    color: '#7d8f4e',
+    color: '#76874a',
     time: 25,
     servings: 2,
     protein: 18,
@@ -46,7 +46,7 @@ module.exports = [
   },
   {
     id: 'spinach-ricotta-frittata',
-    color: '#c98a2b',
+    color: '#ab7524',
     time: 30,
     servings: 2,
     protein: 27,
@@ -169,7 +169,7 @@ module.exports = [
   },
   {
     id: 'lentil-fennel-orange-salad',
-    color: '#d0702a',
+    color: '#c56a27',
     time: 15,
     servings: 2,
     protein: 17,
@@ -210,7 +210,7 @@ module.exports = [
   },
   {
     id: 'lemon-chicken-courgettes',
-    color: '#c9a227',
+    color: '#a2821f',
     time: 20,
     servings: 2,
     protein: 35,

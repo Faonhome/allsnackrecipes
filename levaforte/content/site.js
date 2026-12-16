@@ -37,6 +37,7 @@ const ui = {
         ['Cucina di casa', 'Niente ingredienti introvabili, niente diete estreme.'],
       ],
     },
+    a11y: { skip: 'Vai al contenuto', bigger: 'Testo più grande', normal: 'Testo normale', print: 'Stampa la ricetta', home: 'Home', hint: 'Tocca un ingrediente per spuntarlo quando lo hai preparato.', seriesNav: 'Feste' },
     series: {
       title: 'Feste leggere: 15 ricette fino a Capodanno',
       desc: 'Quindici ricette leggere e ricche di proteine per le feste: dalla Vigilia a Capodanno, antipasti, piatti di pesce e zuppe per ripartire.',
@@ -135,6 +136,7 @@ const ui = {
         ['Cuisine de tous les jours', 'Pas d’ingrédients introuvables, pas de régime extrême.'],
       ],
     },
+    a11y: { skip: 'Aller au contenu', bigger: 'Texte plus grand', normal: 'Texte normal', print: 'Imprimer la recette', home: 'Accueil', hint: 'Touchez un ingrédient pour le cocher une fois préparé.', seriesNav: 'Fêtes' },
     series: {
       title: 'Fêtes légères : 15 recettes jusqu’au Nouvel An',
       desc: 'Quinze recettes légères et riches en protéines pour les fêtes : du réveillon au Nouvel An, entrées, poissons et soupes pour repartir.',
@@ -231,6 +233,7 @@ const ui = {
         ['Cocina de casa', 'Sin ingredientes difíciles de encontrar, sin dietas extremas.'],
       ],
     },
+    a11y: { skip: 'Ir al contenido', bigger: 'Texto más grande', normal: 'Texto normal', print: 'Imprimir la receta', home: 'Inicio', hint: 'Toca un ingrediente para marcarlo cuando lo tengas listo.', seriesNav: 'Fiestas' },
     series: {
       title: 'Fiestas ligeras: 15 recetas hasta Año Nuevo',
       desc: 'Quince recetas ligeras y ricas en proteínas para las fiestas: de Nochebuena a Año Nuevo, entrantes, pescados y sopas para retomar el ritmo.',
@@ -327,6 +330,7 @@ const ui = {
         ['Home cooking', 'No hard-to-find ingredients, no extreme diets.'],
       ],
     },
+    a11y: { skip: 'Skip to content', bigger: 'Larger text', normal: 'Normal text', print: 'Print the recipe', home: 'Home', hint: 'Tap an ingredient to tick it off once it is ready.', seriesNav: 'Holidays' },
     series: {
       title: 'Light holidays: 15 recipes until New Year',
       desc: 'Fifteen light, protein-rich recipes for the holidays: from Christmas Eve to New Year, starters, fish dishes and soups to reset.',

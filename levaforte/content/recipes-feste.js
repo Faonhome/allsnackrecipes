@@ -5,7 +5,7 @@ const S = 'feste';
 
 module.exports = [
   {
-    id: 'pumpkin-cannellini-soup', series: S, day: 1, color: '#d0702a', time: 30, servings: 2, protein: 15,
+    id: 'pumpkin-cannellini-soup', series: S, day: 1, color: '#c56a27', time: 30, servings: 2, protein: 15,
     t: {
       it: { slug: 'crema-di-zucca-e-cannellini', title: 'Crema di zucca e cannellini', intro: 'Per cominciare le feste con leggerezza: una crema dolce e vellutata, resa più sostanziosa dai fagioli.',
         ingredients: ['500 g di zucca pulita', '240 g di fagioli cannellini cotti, scolati', '1 cipolla piccola', '500 ml di brodo vegetale', '100 g di yogurt greco bianco', '1 cucchiaio di olio extravergine di oliva', 'salvia, sale e pepe'],
@@ -68,7 +68,7 @@ module.exports = [
     },
   },
   {
-    id: 'rye-salmon-ricotta-toasts', series: S, day: 4, color: '#c98a2b', time: 10, servings: 2, protein: 19,
+    id: 'rye-salmon-ricotta-toasts', series: S, day: 4, color: '#ab7524', time: 10, servings: 2, protein: 19,
     t: {
       it: { slug: 'tartine-di-segale-salmone-e-ricotta', title: 'Tartine di segale con salmone e ricotta', intro: 'L’antipasto delle feste in dieci minuti, senza cottura. Con un’insalata diventa una cena leggera.',
         ingredients: ['4 fette di pane di segale', '100 g di salmone affumicato', '100 g di ricotta', 'scorza di mezzo limone', '1 cetriolo piccolo', 'aneto o erba cipollina, pepe'],
@@ -110,7 +110,7 @@ module.exports = [
     },
   },
   {
-    id: 'chicken-pastina-broth', series: S, day: 6, color: '#c9a227', time: 30, servings: 2, protein: 28,
+    id: 'chicken-pastina-broth', series: S, day: 6, color: '#a2821f', time: 30, servings: 2, protein: 28,
     t: {
       it: { slug: 'pastina-in-brodo-con-pollo-e-verdure', title: 'Pastina in brodo con pollo e verdure', intro: 'Il piatto che scalda e consola. Con il pollo dentro diventa una cena completa in una sola pentola.',
         ingredients: ['200 g di petto di pollo', '80 g di pastina', '1 carota', '1 costa di sedano', '1 zucchina', '1 litro di brodo', '20 g di parmigiano grattugiato'],
@@ -152,7 +152,7 @@ module.exports = [
     },
   },
   {
-    id: 'citrus-baked-prawns', series: S, day: 8, color: '#d0702a', time: 20, servings: 2, protein: 24,
+    id: 'citrus-baked-prawns', series: S, day: 8, color: '#c56a27', time: 20, servings: 2, protein: 24,
     t: {
       it: { slug: 'gamberi-al-forno-agli-agrumi', title: 'Gamberi al forno agli agrumi', intro: 'Per la sera della Vigilia: pochi ingredienti, dieci minuti di forno e un profumo di festa.',
         ingredients: ['300 g di gamberi sgusciati', '1 arancia', '1 limone', '30 g di pangrattato', '1 cucchiaio di olio extravergine di oliva', 'prezzemolo, sale e pepe'],
@@ -173,7 +173,7 @@ module.exports = [
     },
   },
   {
-    id: 'orange-turkey-escalopes', series: S, day: 9, color: '#c98a2b', time: 20, servings: 2, protein: 36,
+    id: 'orange-turkey-escalopes', series: S, day: 9, color: '#ab7524', time: 20, servings: 2, protein: 36,
     t: {
       it: { slug: 'scaloppine-di-tacchino-all-arancia', title: 'Scaloppine di tacchino all’arancia', intro: 'Un secondo per il pranzo di Natale che non appesantisce: tenero, profumato e pronto in venti minuti.',
         ingredients: ['300 g di fesa di tacchino a fette', '1 arancia', '1 cucchiaio di farina', '1 cucchiaio di olio extravergine di oliva', 'timo, sale e pepe'],
@@ -194,7 +194,7 @@ module.exports = [
     },
   },
   {
-    id: 'leftover-frittata', series: S, day: 10, color: '#c9a227', time: 20, servings: 2, protein: 20,
+    id: 'leftover-frittata', series: S, day: 10, color: '#a2821f', time: 20, servings: 2, protein: 20,
     t: {
       it: { slug: 'frittata-del-giorno-dopo', title: 'Frittata del giorno dopo', intro: 'A Santo Stefano non si butta niente: le verdure avanzate diventano una cena leggera in venti minuti.',
         ingredients: ['4 uova', '200 g di verdure cotte avanzate', '40 g di parmigiano grattugiato', '1 cucchiaino di olio extravergine di oliva', 'prezzemolo, sale e pepe'],
@@ -215,7 +215,7 @@ module.exports = [
     },
   },
   {
-    id: 'barley-vegetable-soup', series: S, day: 11, color: '#7d8f4e', time: 30, servings: 2, protein: 17,
+    id: 'barley-vegetable-soup', series: S, day: 11, color: '#76874a', time: 30, servings: 2, protein: 17,
     t: {
       it: { slug: 'zuppa-di-orzo-e-verdure', title: 'Zuppa di orzo e verdure', intro: 'Dopo i pranzi delle feste, una zuppa semplice che rimette in ordine: verdure, cereali e legumi.',
         ingredients: ['100 g di orzo perlato', '240 g di fagioli cannellini cotti, scolati', '400 g di verdure miste a dadini', '800 ml di brodo vegetale', '20 g di parmigiano grattugiato', '1 cucchiaio di olio extravergine di oliva', 'sale e pepe'],
@@ -257,7 +257,7 @@ module.exports = [
     },
   },
   {
-    id: 'cauliflower-soup-eggs', series: S, day: 13, color: '#7d8f4e', time: 25, servings: 2, protein: 15,
+    id: 'cauliflower-soup-eggs', series: S, day: 13, color: '#76874a', time: 25, servings: 2, protein: 15,
     t: {
       it: { slug: 'vellutata-di-cavolfiore-con-uova-e-nocciole', title: 'Vellutata di cavolfiore con uova e nocciole', intro: 'Cremosa senza panna. L’uovo sodo e le nocciole la trasformano in un piatto unico.',
         ingredients: ['500 g di cavolfiore', '1 patata piccola', '500 ml di brodo vegetale', '100 ml di latte', '2 uova', '20 g di nocciole', 'noce moscata, sale e pepe'],
