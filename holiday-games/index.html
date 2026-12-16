@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holiday Snack Games: Which One Wins? | AllSnackRecipes</title>
+<meta name="description" content="Eight quick holiday games: real, dated store prices, where famous American dishes come from, a pot-shuffling test and a photo memory match.">
+<link rel="canonical" href="https://allsnackrecipes.com/holiday-games/">
+<link rel="stylesheet" href="games.css?v=9">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AllSnackRecipes">
+<meta property="og:title" content="Holiday Snack Games: Which One Wins?">
+<meta property="og:description" content="Eight quick holiday games: real, dated store prices, where famous American dishes come from, a pot-shuffling test and a photo memory match.">
+<meta property="og:url" content="https://allsnackrecipes.com/holiday-games/">
+<meta property="og:image" content="https://allsnackrecipes.com/img/og-games.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body class="xmas">
+<a class="skip" href="#game">Skip to the game</a>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="garland" aria-hidden="true" id="garland"></div>
+<header class="site">
+  <a class="logo" href="https://allsnackrecipes.com/"><span class="logo-text">All<span>Snack</span>Recipes</span></a>
+  <button id="sound" class="mini" type="button" aria-pressed="false">Sound: off</button>
+</header>
+<main class="frame" id="frame">
+  <h1 id="title">Holiday Snack Games</h1>
+  <p class="lead" id="lead">Real prices from real store pages. Pick a game.</p>
+  <div class="tabs" role="tablist" aria-label="Choose a game">
+    <button role="tab" id="tab-win" aria-selected="true" aria-controls="game" type="button">Which one wins?</button>
+    <button role="tab" id="tab-guess" aria-selected="false" aria-controls="game" type="button">Guess the cost</button>
+    <button role="tab" id="tab-where" aria-selected="false" aria-controls="game" type="button">Where's it from?</button>
+    <button role="tab" id="tab-pot" aria-selected="false" aria-controls="game" type="button">Find the pot</button>
+    <button role="tab" id="tab-match" aria-selected="false" aria-controls="game" type="button">Holiday match</button>
+    <button role="tab" id="tab-build" aria-selected="false" aria-controls="game" type="button">Build the dish</button>
+    <button role="tab" id="tab-lr" aria-selected="false" aria-controls="game" type="button">Left or right?</button>
+    <button role="tab" id="tab-origin" aria-selected="false" aria-controls="game" type="button">Origin story</button>
+  </div>
+  <section id="game" role="tabpanel" aria-live="off" tabindex="-1"></section>
+  <p class="sr" id="live" aria-live="polite"></p>
+  <p class="notes" id="notes"></p>
+</main>
+<footer class="site">
+  <p>Prices are read on each store's own page on the date shown and can differ by store and over time. Cost per serving counts the ingredients we list, as on each recipe page. Protein comes from the label. This is not nutrition or health advice.</p>
+  <p>No account needed. We do not save your answers. <a href="https://allsnackrecipes.com/">Back to all recipes</a> | <a href="https://allsnackrecipes.com/how-we-check/">How we check prices</a></p>
+</footer>
+<script src="data.js"></script>
+<script src="dishes.js"></script>
+<script src="deco.js?v=9"></script>
+<script src="games.js?v=9"></script>
+</body>
+</html>

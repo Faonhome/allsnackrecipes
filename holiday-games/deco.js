@@ -1,0 +1,14 @@
+/* Festive decoration drawn in code (no images): trees, gifts and a bough border at Christmas, fireworks and stars for New Year. */
+(function () {
+  var f = document.getElementById('frame'); if (!f) return;
+  var xmas = document.body.classList.contains('xmas');
+  var tree = '<svg viewBox="0 0 80 110" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><polygon points="40,4 46,20 52,20 41,2" fill="#F4B740"/><polygon points="40,6 62,44 18,44" fill="#2F7A4E"/><polygon points="40,24 68,70 12,70" fill="#3E8E5E"/><polygon points="40,46 74,96 6,96" fill="#2F7A4E"/><rect x="34" y="96" width="12" height="12" fill="#6b4423"/><circle cx="36" cy="40" r="4" fill="#E8553A"/><circle cx="48" cy="62" r="4.5" fill="#F4B740"/><circle cx="28" cy="78" r="4.5" fill="#4D8BE0"/><circle cx="52" cy="88" r="4" fill="#E8553A"/><circle cx="40" cy="58" r="3.5" fill="#fff"/><path d="M18 44 q22 -6 44 0 M12 70 q28 -8 56 0 M6 96 q34 -9 68 0" stroke="#fff" stroke-width="3" fill="none" opacity=".85"/></svg>';
+  var gifts = '<svg viewBox="0 0 110 80" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="4" y="34" width="40" height="40" fill="#E8553A"/><rect x="21" y="34" width="6" height="40" fill="#F4B740"/><rect x="4" y="50" width="40" height="6" fill="#F4B740"/><ellipse cx="17" cy="30" rx="9" ry="6" fill="#F4B740"/><ellipse cx="31" cy="30" rx="9" ry="6" fill="#F4B740"/><rect x="50" y="48" width="30" height="26" fill="#4D8BE0"/><rect x="62" y="48" width="6" height="26" fill="#fff"/><rect x="50" y="58" width="30" height="5" fill="#fff"/><rect x="84" y="40" width="22" height="34" fill="#3E8E5E"/><rect x="92" y="40" width="6" height="34" fill="#F4B740"/></svg>';
+  var fire = '<svg viewBox="0 0 90 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g stroke="#F4B740" stroke-width="4" stroke-linecap="round"><path d="M45 45 L45 8 M45 45 L45 82 M45 45 L8 45 M45 45 L82 45 M45 45 L19 19 M45 45 L71 71 M45 45 L71 19 M45 45 L19 71"/></g><g fill="#E8553A"><circle cx="45" cy="6" r="4"/><circle cx="45" cy="84" r="4"/><circle cx="6" cy="45" r="4"/><circle cx="84" cy="45" r="4"/></g><g fill="#4D8BE0"><circle cx="18" cy="18" r="4"/><circle cx="72" cy="72" r="4"/><circle cx="72" cy="18" r="4"/><circle cx="18" cy="72" r="4"/></g></svg>';
+  var star = '<svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><polygon points="30,3 37,22 57,23 41,35 47,55 30,43 13,55 19,35 3,23 23,22" fill="#F4B740" stroke="#B8860B" stroke-width="2"/></svg>';
+  function add(cls, svg) { var d = document.createElement('div'); d.className = 'corner ' + cls; d.innerHTML = svg; f.appendChild(d); }
+  var b = document.createElement('div'); b.className = 'bough-top'; b.setAttribute('aria-hidden', 'true'); f.appendChild(b);
+  if (xmas) { add('bl', tree); add('br', tree); add('tl', star); add('tr', star); }
+  else { add('bl', fire); add('br', fire); add('tl', star); add('tr', star); }
+  f.style.position = 'relative';
+})();
