@@ -18,6 +18,7 @@ $('#title').textContent = THEME === 'xmas' ? 'Christmas Snack Games' : 'New Year
 $('#lead').textContent = THEME === 'xmas' ? 'Real prices, real dishes, real fun. Pick a game.' : 'Ring in the new year with real prices and real dishes. Pick a game.';
 
 /* ---- data (recipes not yet released stay hidden) ---- */
+MORE_RECIPES.sort(function () { return Math.random() - .5; });
 var RECIPES = D.recipes.filter(function (r) { return r.release <= TODAY; });
 var SNACKS = D.snacks.filter(function (s) { return s.photo; });
 $('#notes').textContent = 'Recipe prices checked ' + D.recipes.map(function (r) { return r.checked; }).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(' and ') + ' at traderjoes.com. Store snack prices checked Dec 15, 2026 on each store\'s page. Snack photos show the ingredient, not the exact product.';
@@ -99,9 +100,13 @@ function overScreen(label, big, msg, again, shareText, pct, againLabel) {
 }
 
 /* ---- keep the visitor cooking: recipe cards ---- */
+var STRIP_LAST = [];
+function full(x) { return x.name.indexOf(x.store) === 0 ? x.name : x.store + ' ' + x.name; }
 function recipeStrip(title) {
   var box = el('div', 'strip'); box.appendChild(el('p', 'strip-h', title || 'Hungry now? Cook one of these'));
-  var row = el('div', 'strip-row'); shuffle(RECIPES).slice(0, 3).forEach(function (r) { var a = el('a', 'rcard'); a.href = SITE + r.url; a.target = '_blank'; a.rel = 'noopener'; var im = el('img'); im.src = r.img; im.alt = ''; a.appendChild(im); a.appendChild(el('span', null, r.title)); a.appendChild(el('small', null, money(r.per) + ' per serving')); row.appendChild(a); });
+  var row = el('div', 'strip-row'), pool = MORE_RECIPES.slice(1); /* the first one is shown beside the game */
+  var fresh = pool.filter(function (r) { return STRIP_LAST.indexOf(r[0]) < 0; }); pool = shuffle(fresh).slice(0, 3); STRIP_LAST = pool.map(function (r) { return r[0]; });
+  pool.forEach(function (r) { var a = el('a', 'rcard'); a.href = SITE + '/recipes/' + r[0] + '/'; a.target = '_blank'; a.rel = 'noopener'; var im = el('img'); im.src = '/img/recipes/' + r[0] + '-480.webp'; im.alt = ''; a.appendChild(im); a.appendChild(el('span', null, r[1])); a.appendChild(el('small', null, 'About ' + r[2] + ' g of protein ' + (r[3] || 'a serving'))); row.appendChild(a); });
   box.appendChild(row); return box;
 }
 /* ---- free recipe PDFs shown directly (60% or better), no email asked ---- */
@@ -142,12 +147,12 @@ function nextWin() {
   var vals = r.pair.map(function (x) { return r.kind === 'recipe' ? x.per : x.perDollar; });
   r.winIdx = vals[0] > vals[1] ? (r.kind === 'recipe' ? 1 : 0) : (r.kind === 'recipe' ? 0 : 1);
   r.pair.forEach(function (x, i) {
-    var b = el('button', 'card'); b.type = 'button'; b.setAttribute('aria-label', r.kind === 'recipe' ? x.title : x.store + ' ' + x.name);
+    var b = el('button', 'card'); b.type = 'button'; b.setAttribute('aria-label', r.kind === 'recipe' ? x.title : full(x));
     var inn = el('span', 'in'), f = el('span', 'face front'), back = el('span', 'face back');
     var im = el('img'); im.alt = '';
     if (r.kind === 'recipe') { im.src = x.img; f.appendChild(im); f.appendChild(el('span', 'cap', x.title)); }
-    else { f.classList.add('ing'); im.src = 'img/ing/' + x.photo + '.webp'; f.appendChild(im); var c = el('span', 'cap', x.store + ' ' + x.name); c.appendChild(el('small', null, x.size)); f.appendChild(c); }
-    back.appendChild(el('span', 'fine nm', r.kind === 'recipe' ? x.title : x.store + ' ' + x.name));
+    else { f.classList.add('ing'); im.src = 'img/ing/' + x.photo + '.webp'; f.appendChild(im); var c = el('span', 'cap', full(x)); c.appendChild(el('small', null, x.size)); f.appendChild(c); }
+    back.appendChild(el('span', 'fine nm', r.kind === 'recipe' ? x.title : full(x)));
     if (r.kind === 'recipe') { back.appendChild(el('span', 'big', money(x.per))); back.appendChild(el('span', 'unit', 'per serving')); back.appendChild(el('span', 'fine', 'makes ' + x.yield_ + ', checked ' + x.checked)); }
     else { back.appendChild(el('span', 'big', x.perDollar.toFixed(1) + ' g')); back.appendChild(el('span', 'unit', 'protein per $1')); back.appendChild(el('span', 'fine', money(x.price) + ', ' + x.servings + ' servings, ' + x.protein + ' g each, checked ' + x.checked)); }
     back.setAttribute('aria-hidden', 'true'); inn.appendChild(f); inn.appendChild(back); b.appendChild(inn);
@@ -163,7 +168,7 @@ function answerWin(i, btn) {
   if (W1.busy) return; W1.busy = true;
   var r = W1.cur, ok = i === r.winIdx, cards = G.querySelectorAll('.card'), msg = $('#msg'), row = $('#row');
   cards.forEach(function (c, k) { c.querySelector('.back').removeAttribute('aria-hidden'); c.classList.add('flip'); c.classList.add(k === r.winIdx ? 'right' : 'wrong'); c.disabled = true; });
-  var w = r.pair[r.winIdx], wn = r.kind === 'recipe' ? w.title : w.store + ' ' + w.name;
+  var w = r.pair[r.winIdx], wn = r.kind === 'recipe' ? w.title : full(w);
   if (ok) {
     W1.streak++; $('#streak').textContent = 'Streak: ' + W1.streak + ', tries: ' + W1.lives; $('#streak').classList.add('pop');
     msg.textContent = 'Yes! ' + wn + (r.kind === 'recipe' ? ' costs less.' : ' gives more protein per dollar.'); msg.className = 'msg ok'; ding(); celebrate(btn); say(msg.textContent);
@@ -415,7 +420,7 @@ function overOrigin() { var s = G8.score, mx = ROUNDS8 * 3; overScreen('Your poi
 
 var CUR = 'win';
 var bottom = el('div', 'bottomstrip'); bottom.id = 'bottomstrip'; G.parentNode.insertBefore(bottom, $('#notes'));
-function refreshStrip() { bottom.textContent = ''; bottom.appendChild(recipeStrip('Keep playing, or cook what you saw')); }
+function refreshStrip() { bottom.textContent = ''; bottom.appendChild(recipeStrip('Hungry? Make one of these')); }
 /* ---- tabs ---- */
 var KEYS = ['win', 'guess', 'where', 'pot', 'match', 'build', 'lr', 'origin'], tabs = {}, STARTS = { win: startWin, guess: startGuess, where: startWhere, pot: startPot, match: startMatch, build: startBuild, lr: startLR, origin: startOrigin };
 KEYS.forEach(function (k) { tabs[k] = $('#tab-' + k); });
