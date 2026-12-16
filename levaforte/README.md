@@ -17,6 +17,7 @@ The pages are written to `public/`. That folder is what gets hosted.
 - `content/recipes.js`: the recipes, with one text block per language.
 - `static/`: style, script and icon, copied as is.
 - `build.js`: the page generator, no dependencies.
+- `content/guide.js` and `guide/make-pdf.js`: the free guide. `node guide/make-pdf.js` writes the PDF into `static/` (needs Playwright with Chromium); the PDF is committed, so the site build itself needs nothing.
 
 ## Add a language
 

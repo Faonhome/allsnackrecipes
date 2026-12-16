@@ -210,7 +210,7 @@ Aucun jugement avant environ 1 000 emails et 30 ventes.
 |---|---|---|
 | 1 | Vérifier la marque Levaforte, réserver `levaforte.it` et les comptes sociaux | Toi |
 | 1 | Mettre le site en ligne sur Cloudflare Pages | Toi |
-| 2 | Écrire et mettre en page le PDF « 7 cene leggere » | À faire |
+| 2 | PDF « 7 cene leggere » : fait (`static/7-cene-leggere.pdf`, 7 pages) ; à faire relire par une native | Fait |
 | 3 | Choisir l'outil d'email et brancher le formulaire | Toi, puis site |
 | 4 | Faire relire l'italien par une native | Toi |
 | 5 | Photos ou captures vidéo pour les recettes | Toi |
