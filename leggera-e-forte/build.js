@@ -15,6 +15,24 @@ for (const lang of site.languages) {
   if (!ui[lang]) throw new Error(`Language "${lang}" is listed in site.languages but has no block in ui`);
 }
 
+// Stop on incomplete or clashing recipe texts instead of publishing a broken page.
+for (const lang of site.languages) {
+  const seen = new Set();
+  for (const r of recipes) {
+    const x = r.t[lang];
+    if (!x) continue;
+    for (const k of ['slug', 'title', 'intro', 'tip']) {
+      if (!x[k]) throw new Error(`Recipe "${r.id}" (${lang}): "${k}" is missing`);
+    }
+    for (const k of ['ingredients', 'steps']) {
+      if (!Array.isArray(x[k]) || !x[k].length) throw new Error(`Recipe "${r.id}" (${lang}): "${k}" is empty`);
+    }
+    if (!/^[a-z0-9-]+$/.test(x.slug)) throw new Error(`Recipe "${r.id}" (${lang}): slug "${x.slug}" must use only a-z, 0-9 and -`);
+    if (seen.has(x.slug)) throw new Error(`Recipe "${r.id}" (${lang}): slug "${x.slug}" is used twice`);
+    seen.add(x.slug);
+  }
+}
+
 // A page is addressed by its key; segs(lang) gives its folder path in each language.
 const pageSegs = {
   home: (l) => [l],
