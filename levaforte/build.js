@@ -17,6 +17,13 @@ for (const lang of site.languages) {
   if (!ui[lang]) throw new Error(`Language "${lang}" is listed in site.languages but has no block in ui`);
 }
 
+// A photo named after the recipe id (static/photos/<id>.jpg, .jpeg, .webp or .png) is picked up by itself.
+for (const r of recipes) {
+  if (r.photo) continue;
+  const found = ['jpg', 'jpeg', 'webp', 'png'].find((ext) => fs.existsSync(path.join(__dirname, 'static', 'photos', `${r.id}.${ext}`)));
+  if (found) r.photo = `${r.id}.${found}`;
+}
+
 // Stop on incomplete or clashing recipe texts instead of publishing a broken page.
 for (const lang of site.languages) {
   const seen = new Set();
@@ -315,6 +322,7 @@ ${guideBand(lang, segs)}`;
       nutrition: { '@type': 'NutritionInformation', proteinContent: `${r.protein} g` },
       author: { '@type': 'Organization', name: site.name },
     };
+    if (r.photo && site.url) jsonld.image = `${site.url}/photos/${r.photo}`;
     write(segs, layout({ lang, segs, alternates, title: `${x.title} | ${site.name}`, desc: x.intro, body, jsonld, current: r.series ? 'series' : 'recipes', crumbs: [r.series ? [t.series.h1, pageSegs.series(lang)] : [t.recipes.h1, pageSegs.recipes(lang)], [x.title]] }));
     count++;
   }
