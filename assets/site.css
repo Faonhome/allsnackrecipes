@@ -140,10 +140,13 @@ a.card:hover .card-img img,a.feature:hover .feature-img img{transform:scale(1.05
 .viewer-cap{width:100%;text-align:center}
 .swap{border-top:1px solid var(--line)}
 footer{margin-top:56px;padding:34px 0}
+.roul-cta{margin:30px 0;padding:20px;border-radius:16px;background:#fff;border:2px dashed var(--sun);text-align:center}
+.roul-cta .t{font-size:22px;font-weight:700;margin-bottom:6px}.roul-cta p{margin:0 0 12px}
+main .roul-cta a{display:inline-block;padding:12px 24px;border-radius:999px;background:#D7263D;color:#fff;font-size:18px;font-weight:700;text-decoration:none}
 .games-cta{margin:36px 0 8px;padding:20px;border-radius:16px;background:#FFF6DF;border:2px solid var(--tomato);text-align:center}
 .games-cta p{margin:0 0 12px}.games-cta .t{font-size:22px;font-weight:700;margin-bottom:6px}
 main .games-cta a{display:inline-block;padding:12px 24px;border-radius:999px;background:#B23A22;color:#fff;font-size:18px;font-weight:700;text-decoration:none}
-@media print{.games-cta,header,footer,.crumbs,.actions,.more-recipes,.faq,.swap,.costbox,ins,.chartfig figcaption{display:none!important}body{background:#fff;font-size:14px}.rhead,.cols{display:block}.hero-img img{max-width:320px}}
+@media print{.roul-cta,.games-cta,header,footer,.crumbs,.actions,.more-recipes,.faq,.swap,.costbox,ins,.chartfig figcaption{display:none!important}body{background:#fff;font-size:14px}.rhead,.cols{display:block}.hero-img img{max-width:320px}}
 
 @media (max-width:900px){
  .grid3.three,.three-col{grid-template-columns:1fr 1fr}
