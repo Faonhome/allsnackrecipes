@@ -140,9 +140,18 @@ a.card:hover .card-img img,a.feature:hover .feature-img img{transform:scale(1.05
 .viewer-cap{width:100%;text-align:center}
 .swap{border-top:1px solid var(--line)}
 footer{margin-top:56px;padding:34px 0}
-.roul-cta{margin:30px 0;padding:20px;border-radius:16px;background:#fff;border:2px dashed var(--sun);text-align:center}
-.roul-cta .t{font-size:22px;font-weight:700;margin-bottom:6px}.roul-cta p{margin:0 0 12px}
-main .roul-cta a{display:inline-block;padding:12px 24px;border-radius:999px;background:#D7263D;color:#fff;font-size:18px;font-weight:700;text-decoration:none}
+.roul-cta{display:flex;align-items:center;gap:26px;margin:30px 0;padding:26px 28px;border-radius:22px;background:linear-gradient(135deg,#E8553A,#C8102E);color:#fff;text-decoration:none;box-shadow:0 10px 24px rgba(200,16,46,.28)}
+main a.roul-cta{color:#fff;text-decoration:none}
+.roul-cta .rw{flex:0 0 120px;height:120px;border-radius:50%;border:7px solid #fff;background:conic-gradient(#F4B740 0 60deg,#3E8E5E 0 120deg,#FFF6DF 0 180deg,#F4B740 0 240deg,#3E8E5E 0 300deg,#FFF6DF 0);box-shadow:0 0 0 4px rgba(255,255,255,.35);animation:rw 6s linear infinite}
+@keyframes rw{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.roul-cta .rw{animation:none}}
+.roul-cta .rt span{display:block}
+.roul-cta .big{font-family:Georgia,serif;font-size:46px;line-height:1.05;font-weight:700;letter-spacing:-.5px;text-transform:uppercase}
+.roul-cta .t{font-size:24px;font-weight:700;margin:6px 0 4px;color:#FFE9A8}
+.roul-cta .sub{font-size:17px;color:#fff!important;margin-bottom:14px}
+.roul-cta .go{display:inline-block!important;padding:12px 26px;border-radius:999px;background:#F4B740;color:#2A211B;font-size:19px;font-weight:800}
+.roul-cta:hover .go{background:#FFD36B}
+@media (max-width:560px){.roul-cta{flex-direction:column;text-align:center;gap:16px;padding:24px 18px}.roul-cta .big{font-size:38px}.roul-cta .rw{flex-basis:96px;width:96px;height:96px}}
 .games-cta{margin:36px 0 8px;padding:20px;border-radius:16px;background:#FFF6DF;border:2px solid var(--tomato);text-align:center}
 .games-cta p{margin:0 0 12px}.games-cta .t{font-size:22px;font-weight:700;margin-bottom:6px}
 main .games-cta a{display:inline-block;padding:12px 24px;border-radius:999px;background:#B23A22;color:#fff;font-size:18px;font-weight:700;text-decoration:none}
