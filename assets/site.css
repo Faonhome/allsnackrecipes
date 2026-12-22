@@ -98,7 +98,7 @@ aside{position:sticky;top:20px}
 .band h3{font-size:24px}.band p{color:#CFC4BA;margin:0}
 footer{margin-top:40px;background:#fff;border-top:1px solid var(--line);padding:26px 0;font-size:17px;color:var(--muted)}
 .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot b{color:var(--ink)}
-.foot nav{display:flex;gap:18px;flex-wrap:wrap}
+.foot nav{display:flex;gap:18px;flex-wrap:wrap}.foot nav.social{flex-basis:100%;gap:14px}.foot nav.social span{color:var(--ink);font-weight:600}
 .pill{display:inline-block;background:var(--tomato);color:#fff;font-weight:700;border-radius:20px;padding:3px 12px;font-size:16px}
 .pill.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
 .pill.big{font-size:20px;padding:7px 18px}
