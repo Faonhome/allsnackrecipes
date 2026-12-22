@@ -418,11 +418,53 @@ function nextOrigin() {
 }
 function overOrigin() { var s = G8.score, mx = ROUNDS8 * 3; overScreen('Your points', s + ' / ' + mx, s <= 6 ? 'Now you know a few food stories. Try again!' : s < mx ? 'Nice. You know where food comes from.' : 'Perfect. A food historian!', startOrigin, 'I scored ' + s + ' out of ' + mx + ' points on Origin story. Can you beat me?', s / mx); }
 
+/* ---- game 9: stop the star (Christmas Tree Veggie Tray). The photo is grey until the star lands on top. ---- */
+var G9 = null, STAR9 = { x: 49.67, y: 16, r: 34, w: 21.67 }, LIGHTS9 = [[54.6, 34.8], [42.1, 38.2], [58.2, 46.9], [34.4, 51.8], [47.6, 57.5], [72.1, 65.1], [32.8, 67.4], [58.6, 67.6]];
+function startStar() { G9 = { level: 0, lives: 3, a: 150, run: false, tk: token }; drawStar(); }
+function starPos(st, a) { var r = a * Math.PI / 180; st.style.left = (50 + STAR9.r * Math.sin(r) - STAR9.w / 2) + '%'; st.style.top = (50 - STAR9.r * Math.cos(r) - STAR9.w / 2) + '%'; st.style.transform = 'rotate(' + (a * 2) + 'deg)'; }
+function drawStar() {
+  var g = G9; G.textContent = '';
+  var hud = el('div', 'hud'); hud.appendChild(el('span', null, 'Stop the star')); var sc = el('span', 'streak', 'Trees lit: ' + g.level + ', tries ' + g.lives); hud.appendChild(sc); G.appendChild(hud);
+  G.appendChild(el('p', 'q', 'Stop the star on top of the tree to light it up.'));
+  var stage = el('div', 'starstage'), base = el('img', 'sbase'), slot = el('div', 'sslot'), st = el('img', 'sstar');
+  base.src = 'img/star/tree-base.webp'; base.alt = 'A Christmas tree made of broccoli and cherry tomatoes on a dark board, in black and white'; st.src = 'img/star/star.webp'; st.alt = '';
+  slot.innerHTML = '<svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,6 61,38 95,38 67,58 78,91 50,71 22,91 33,58 5,38 39,38" /></svg>';
+  slot.style.left = (STAR9.x - STAR9.w / 2) + '%'; slot.style.top = (STAR9.y - STAR9.w / 2) + '%';
+  stage.appendChild(base); LIGHTS9.forEach(function (p, i) { var l = el('span', 'slight'); l.style.left = p[0] + '%'; l.style.top = p[1] + '%'; l.style.animationDelay = (i * .13) + 's'; stage.appendChild(l); });
+  stage.appendChild(slot); stage.appendChild(st); G.appendChild(stage);
+  var row = el('div', 'row'), stop = el('button', 'btn sstop', 'Stop the star'); stop.type = 'button'; row.appendChild(stop); G.appendChild(row);
+  var msg = el('p', 'msg', 'Tap the button or the picture when the star is on top.'); msg.id = 'msg'; G.appendChild(msg);
+  var mk = el('p', 'smake'), a = el('a', null, 'Make this tree: Christmas Tree Veggie Tray With Yogurt Ranch'); a.href = SITE + '/recipes/christmas-tree-veggie-tray-yogurt-ranch/'; a.target = '_blank'; a.rel = 'noopener'; mk.appendChild(a); G.appendChild(mk);
+  var speed = (reduce ? 70 : 120) + g.level * (reduce ? 12 : 28), dir = g.level % 2 ? -1 : 1, tol = Math.max(7, 13 - g.level), last = null;
+  g.a = 150 + rnd(120); g.run = true; starPos(st, g.a);
+  function tick(t) {
+    if (G9 !== g || g.tk !== token || !g.run || !document.body.contains(st)) return;
+    if (last != null) g.a = (g.a + dir * speed * Math.min(.05, (t - last) / 1000) + 360) % 360;
+    last = t; starPos(st, g.a); requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+  function halt() {
+    if (!g.run || G9 !== g) return; g.run = false; stop.disabled = true;
+    var d = g.a > 180 ? g.a - 360 : g.a;
+    if (Math.abs(d) <= tol) {
+      g.level++; st.style.transition = 'left .25s,top .25s,transform .25s'; starPos(st, 0); stage.classList.add('lit'); ding(); celebrate(stage);
+      sc.textContent = 'Trees lit: ' + g.level + ', tries ' + g.lives; msg.className = 'msg ok'; msg.textContent = 'The tree lights up! Next one is faster.'; say('The tree lights up. Trees lit: ' + g.level);
+      setTimeout(function () { if (G9 === g && g.tk === token) drawStar(); }, reduce ? 2600 : 2000);
+    } else {
+      g.lives--; buzz(); sc.textContent = 'Trees lit: ' + g.level + ', tries ' + g.lives; msg.className = 'msg bad';
+      msg.textContent = (d > 0 === (dir > 0) ? 'Too late.' : 'Too early.') + (g.lives > 0 ? ' Try again.' : ''); say(msg.textContent);
+      setTimeout(function () { if (G9 !== g || g.tk !== token) return; if (g.lives <= 0) return overStar(); drawStar(); }, 1100);
+    }
+  }
+  stop.addEventListener('click', halt); stage.addEventListener('click', halt); stop.focus();
+}
+function overStar() { var s = G9.level; overScreen('Trees lit', String(s), s === 0 ? 'So close. Try again?' : s < 4 ? 'Nice timing.' : s < 8 ? 'Sharp eyes and quick hands.' : 'Star of the party!', startStar, 'I lit ' + s + ' Christmas tree' + (s === 1 ? '' : 's') + ' in the Stop the star game. Can you beat me?'); }
+
 var CUR = 'win';
 var bottom = el('div', 'bottomstrip'); bottom.id = 'bottomstrip'; G.parentNode.insertBefore(bottom, $('#notes'));
 function refreshStrip() { bottom.textContent = ''; bottom.appendChild(recipeStrip('Hungry? Make one of these')); }
 /* ---- tabs ---- */
-var KEYS = ['win', 'guess', 'where', 'pot', 'match', 'build', 'lr', 'origin'], tabs = {}, STARTS = { win: startWin, guess: startGuess, where: startWhere, pot: startPot, match: startMatch, build: startBuild, lr: startLR, origin: startOrigin };
+var KEYS = ['win', 'guess', 'where', 'pot', 'match', 'build', 'lr', 'origin', 'star'], tabs = {}, STARTS = { star: startStar, win: startWin, guess: startGuess, where: startWhere, pot: startPot, match: startMatch, build: startBuild, lr: startLR, origin: startOrigin };
 KEYS.forEach(function (k) { tabs[k] = $('#tab-' + k); });
 function select(k, focus) { token++; CUR = k; refreshStrip(); KEYS.forEach(function (t) { tabs[t].setAttribute('aria-selected', t === k); tabs[t].tabIndex = t === k ? 0 : -1; }); STARTS[k](); if (focus) tabs[k].focus(); }
 KEYS.forEach(function (k, i) {
