@@ -15,7 +15,7 @@ header{background:#fff;border-bottom:1px solid var(--line)}
 .logo-sub{display:block;font-size:12px;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase}
 header nav{display:flex;gap:22px;font-size:18px;font-weight:600;flex-wrap:wrap}
 header nav a{padding:6px 0;border-bottom:3px solid transparent;text-decoration:none}
-header nav a.p{border-color:var(--tomato)} header nav a.k{border-color:var(--sun)} header nav a.g{border-color:var(--green)} header nav a.d{border-color:#7A4E9A} header nav a.m{border-color:#4D8BE0}
+header nav a.p{border-color:var(--tomato)} header nav a.k{border-color:var(--sun)} header nav a.g{border-color:var(--green)} header nav a.d{border-color:#7A4E9A} header nav a.m{border-color:#4D8BE0} header nav a.sf{border-color:#1F8A8A}
 header nav a.on{color:var(--tomato)}
 .cats-bar{display:flex;align-items:center;gap:8px;padding-bottom:12px;font-size:16px;color:var(--muted);flex-wrap:wrap}
 .f{padding:6px 14px;border-radius:18px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font-weight:600;font-size:16px;text-decoration:none}
@@ -41,7 +41,7 @@ figure{margin:0}
 figcaption{font-size:16px;color:var(--muted);margin-top:6px}
 .pinfig img{width:100%;max-width:340px;height:auto;display:block;border-radius:14px}
 .tag{display:inline-block;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:3px 9px;border-radius:10px;color:#fff;margin:2px 0}
-.t-p{background:#C9432B} .t-k{background:var(--kid)} .t-g{background:#2F7149} .t-d{background:#7A4E9A} .t-n{background:var(--muted)}
+.t-p{background:#C9432B} .t-k{background:var(--kid)} .t-g{background:#2F7149} .t-d{background:#7A4E9A} .t-f{background:#17696B} .t-n{background:var(--muted)}
 .grid3{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
 .card{display:block;text-decoration:none;color:var(--ink)!important}
 .card-img img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
@@ -150,6 +150,12 @@ main .roul-cta a{display:inline-block;padding:14px 30px;border-radius:999px;back
 .games-cta p{margin:0 0 12px}.games-cta .t{font-size:22px;font-weight:700;margin-bottom:6px}
 main .games-cta a{display:inline-block;padding:12px 24px;border-radius:999px;background:#B23A22;color:#fff;font-size:18px;font-weight:700;text-decoration:none}
 @media print{.roul-cta,.games-cta,header,footer,.crumbs,.actions,.more-recipes,.faq,.swap,.costbox,ins,.chartfig figcaption{display:none!important}body{background:#fff;font-size:14px}.rhead,.cols{display:block}.hero-img img{max-width:320px}}
+
+.fact-top{display:grid;grid-template-columns:1fr 320px;gap:44px;align-items:start;padding:18px 0 6px}.fact-top>*{min-width:0}.fact-top .recipe-video{margin:0;width:100%;max-width:320px}
+.fact-text{max-width:760px}.fact-fig{margin:18px 0 0}.fact-text section{padding:22px 0}.fact h1{font-size:46px}
+.srcn{display:inline-block;min-width:22px;padding:0 6px;border-radius:11px;background:#E3F0F0;color:#17696B!important;font-size:14px;font-weight:700;line-height:22px;text-align:center;text-decoration:none}
+li[id^=source-]{scroll-margin-top:16px}li[id^=source-]:target{background:#E3F0F0;border-radius:8px}
+@media (max-width:900px){.fact-top{grid-template-columns:1fr;gap:18px}.fact-top .recipe-video{max-width:380px;margin:0 auto}.fact h1{font-size:32px}}
 
 @media (max-width:900px){
  .grid3.three,.three-col{grid-template-columns:1fr 1fr}
