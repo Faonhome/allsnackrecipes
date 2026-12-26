@@ -1712,11 +1712,6 @@ addpostschemaLD(post, fullImageUrl, currentUrl) {
             "text": typeof instruction === 'object' ? (instruction.instruction || instruction.text || '') : instruction,
             "position": index + 1
         })),
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": post.rating || "4.5",
-            "ratingCount": post.ratingCount || "10"
-        },
         "nutrition": nutritionInfo,
         "url": currentUrl
     };
